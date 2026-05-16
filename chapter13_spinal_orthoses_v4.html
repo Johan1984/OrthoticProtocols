@@ -1,0 +1,750 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Chapter 13 — Spinal Orthoses V4</title><style>
+:root{--navy:#1B3A6B;--teal:#1F7A8C;--teal2:#2A9DB5;--green:#1A6B3A;--amber:#C07A00;--red:#9B2020;--slate:#4E6E8E;--lgrey:#EBF2F7;--mgrey:#C5D8E8;--dgrey:#2D2D2D;--body:#F4F7FA;--white:#FFF;--border:#CBD8E6;--font-display:Georgia,serif;--font-body:Arial,sans-serif;--font-mono:Consolas,monospace}*{box-sizing:border-box}body{margin:0;font-family:var(--font-body);background:var(--body);color:var(--dgrey);line-height:1.45}.site-header{background:var(--navy);padding:18px 36px;display:flex;align-items:center;gap:20px;border-bottom:4px solid var(--teal);position:sticky;top:0;z-index:10}.header-logo{font-family:var(--font-display);font-size:1.5rem;color:white}.header-logo span{color:var(--teal2);font-style:italic}.header-subtitle{font-family:var(--font-mono);font-size:.68rem;color:#b9d2e6;letter-spacing:.08em;text-transform:uppercase}.header-badge{margin-left:auto;background:var(--teal);color:#fff;font-family:var(--font-mono);font-size:.66rem;padding:5px 12px;border-radius:20px}.tabs{display:flex;background:var(--navy);padding:0 36px;gap:2px;border-bottom:3px solid var(--teal);overflow-x:auto}.tab{padding:12px 18px;cursor:pointer;font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;color:#b9d2e6;border-bottom:3px solid transparent;white-space:nowrap}.tab.active{color:white;border-bottom-color:var(--teal2)}.main-container{max-width:1120px;margin:0 auto;padding:26px 18px 80px}.tab-panel{display:none}.tab-panel.active{display:block}.form-section{background:#fff;border:1px solid var(--border);border-radius:9px;margin-bottom:18px;overflow:hidden}.section-header{background:var(--navy);color:#fff;padding:12px 18px;font-family:var(--font-mono);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;display:flex;gap:10px;align-items:center}.num{background:var(--teal);width:25px;height:25px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}.section-body{padding:18px}.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.span-2{grid-column:span 2}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:.72rem;font-family:var(--font-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--slate);font-weight:700;display:flex;align-items:center;gap:6px}.help{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;background:var(--teal);color:#fff;border-radius:50%;font-size:.72rem;cursor:help}.field-hint{font-size:.8rem;color:#517086;font-style:italic;margin:0 0 4px;line-height:1.45}.teach{background:#F7FBFD;border-left:4px solid var(--teal);padding:9px 11px;border-radius:5px;font-size:.82rem;color:#2b5061;margin-top:3px}.norm{background:#fff8e6;border-left:4px solid var(--amber);padding:8px 10px;border-radius:5px;font-size:.8rem;color:#5d4a17}.field input,.field select,.field textarea{border:1.5px solid var(--border);border-radius:5px;padding:9px 11px;font-size:.88rem;background:#FAFCFE}.field textarea{min-height:72px;resize:vertical}.check-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}.check-card{border:1px solid var(--border);border-radius:7px;padding:10px;background:#FAFCFE;font-size:.86rem}.check-card input{margin-right:7px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:6px;padding:11px 18px;font-family:var(--font-mono);font-size:.75rem;text-transform:uppercase;cursor:pointer;font-weight:700}.btn-primary{background:var(--navy);color:#fff}.btn-secondary{background:var(--teal);color:#fff}.btn-outline{background:#fff;color:var(--navy);border:2px solid var(--navy)}#jobcard-output{display:none;background:#fff;border:2px solid var(--navy);border-radius:8px;overflow:hidden}.jc-header{background:var(--navy);color:#fff;padding:22px 26px}.jc-title{font-family:var(--font-display);font-size:1.7rem}.jc-meta{font-family:var(--font-mono);font-size:.7rem;color:#b9d2e6}.jc-body{padding:22px 26px}.jc-section{border:1px solid var(--border);border-radius:6px;margin-bottom:16px;overflow:hidden}.jc-section-title{background:var(--navy);color:#fff;padding:8px 13px;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}.jc-section-body{padding:12px 14px}.jc-row{display:flex;border-bottom:1px solid var(--lgrey);gap:10px;padding:7px 0}.jc-row:last-child{border-bottom:none}.jc-key{min-width:210px;color:var(--navy);font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;font-weight:700}.jc-val{flex:1;font-size:.86rem}.flag{display:inline-block;margin:3px;padding:4px 9px;border-radius:4px;font-family:var(--font-mono);font-size:.7rem;font-weight:700}.flag-critical{background:#FDEAEA;color:var(--red);border:1px solid #f0b5b5}.flag-warning{background:#FFF8E6;color:var(--amber);border:1px solid #efd17b}.flag-info{background:#E8F2FA;color:var(--navy);border:1px solid var(--mgrey)}.instructions-block{background:#F0F8FA;border:1.5px solid var(--teal);border-radius:6px;padding:14px 18px;margin-top:12px}.instr-item{padding:5px 0;border-bottom:1px solid var(--lgrey);font-size:.86rem}.instr-item:last-child{border-bottom:none}.small-note{font-size:.75rem;color:var(--slate);font-family:var(--font-mono)}.ref-table{width:100%;border-collapse:collapse;font-size:.84rem}.ref-table th,.ref-table td{border:1px solid var(--border);padding:8px;text-align:left;vertical-align:top}.ref-table th{background:var(--lgrey);color:var(--navy);font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase}@media(max-width:760px){.site-header{padding:13px 14px}.tabs{padding:0 8px}.main-container{padding:14px 10px}.span-2{grid-column:span 1}.jc-row{display:block}.jc-key{min-width:0;margin-bottom:3px}}@media print{.site-header,.tabs,.actions,.tab-panel:not(#jobcard-tab){display:none!important}body{background:#fff}.main-container{max-width:none;padding:0}#jobcard-output{display:block!important;border:0}.jc-header,.jc-section-title,.flag,.instructions-block{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<header class="site-header"><div><div class="header-logo">Ortho<span>Logic</span> V4</div><div class="header-subtitle">Chapter 13 — Spinal Orthoses | Assessment → Teaching → Job Card</div></div><div class="header-badge">Clinical education mode</div></header>
+<nav class="tabs"><div class="tab active" onclick="switchTab('assessment')">01 Assessment</div><div class="tab" onclick="switchTab('rom')">02 ROM & Strength</div><div class="tab" onclick="switchTab('measure')">03 Measurements</div><div class="tab" onclick="switchTab('jobcard')">04 Job Card</div></nav>
+<div class="main-container">
+<div id="assessment-tab" class="tab-panel active">
+<div class="form-section"><div class="section-header"><span class="num">1</span>Patient & Clinical Context</div><div class="section-body"><div class="form-grid">
+<div class="field"><label>Patient full name <span class="help" title="Patient identifiers must match the hospital file.">?</span></label><p class="field-hint">Use the patient name as recorded in the file. This appears on the job card.</p><input type="text" id="pt_name" placeholder="Surname, First name"></div>
+<div class="field"><label>File / patient number <span class="help" title="Always check the patient identifier before assessment.">?</span></label><p class="field-hint">Record the file number for traceability and medico-legal documentation.</p><input type="text" id="pt_file" placeholder="Hospital number"></div>
+<div class="field"><label>Age group <span class="help" title="Paediatric norms vary with age; compare to developmental stage and opposite side.">?</span></label><p class="field-hint">Select adult or paediatric. This changes how ROM and strength findings are interpreted. Paediatric patients need growth allowance and developmental interpretation.</p><select id="age_group"><option value="Adult">Adult</option><option value="Paediatric: infant/toddler">Paediatric: infant/toddler</option><option value="Paediatric: child">Paediatric: child</option><option value="Paediatric: adolescent">Paediatric: adolescent</option></select></div>
+<div class="field"><label>Primary diagnosis <span class="help" title="Use clinical diagnosis plus functional problem where possible.">?</span></label><p class="field-hint">Record the diagnosis from the referral and your assessment. The diagnosis helps the system explain why a device is recommended.</p><input type="text" id="diagnosis" placeholder="e.g. CP diplegia, diabetic neuropathy, OA knee"></div>
+<div class="field"><label>Clinician / HPCSA number <span class="help" title="Important for accountability and job-card communication.">?</span></label><p class="field-hint">Documents who performed and prescribed the assessment.</p><input type="text" id="clinician" placeholder="Name and registration"></div>
+<div class="field"><label>Assessment date <span class="help" title="Review periods are calculated from this date.">?</span></label><p class="field-hint">Date of the assessment. Use current assessment date, not referral date.</p><input type="text" id="assessment_date" placeholder="DD/MM/YYYY"></div>
+</div></div></div>
+<div class="form-section"><div class="section-header"><span class="num">2</span>Spinal Orthoses Clinical Findings</div><div class="section-body"><p class="teach"><strong>Junior clinician reminder:</strong> Tick findings only when you have observed, measured or confirmed them. Do not force correction into fixed deformity. In high-risk skin, neuropathy, burns, vascular compromise or paediatrics, prioritise protection, comfort, growth and review.</p><div class="check-grid"><label class="check-card"><input type="checkbox" class="finding" value="Acute spinal trauma" onchange="updateLiveConflicts()"><strong>Acute spinal trauma</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Post-operative spinal precautions" onchange="updateLiveConflicts()"><strong>Post-operative spinal precautions</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Scoliosis curve" onchange="updateLiveConflicts()"><strong>Scoliosis curve</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Kyphosis" onchange="updateLiveConflicts()"><strong>Kyphosis</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Low back pain" onchange="updateLiveConflicts()"><strong>Low back pain</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Radicular symptoms" onchange="updateLiveConflicts()"><strong>Radicular symptoms</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Neurological deficit" onchange="updateLiveConflicts()"><strong>Neurological deficit</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Poor trunk control" onchange="updateLiveConflicts()"><strong>Poor trunk control</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Pressure risk" onchange="updateLiveConflicts()"><strong>Pressure risk</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label><label class="check-card"><input type="checkbox" class="finding" value="Respiratory compromise" onchange="updateLiveConflicts()"><strong>Respiratory compromise</strong><div class="field-hint">Tick when present. The rules engine will convert this into risk flags, device requirements and clinical rationale.</div></label></div></div></div>
+<div class="form-section"><div class="section-header"><span class="num">3</span>Pain, Skin, Sensation & Function</div><div class="section-body"><div class="form-grid">
+<div class="field"><label>Pain severity 0–10 <span class="help" title="0–3 mild, 4–6 moderate, 7–10 severe. Paediatric patients may need faces scale or caregiver report.">?</span></label><p class="field-hint">Pain changes gait and tolerance. Severe pain should reduce corrective force and increase follow-up priority.</p><input type="number" id="pain" placeholder="0=no pain, 10=worst pain"></div>
+<div class="field"><label>Skin integrity <span class="help" title="Redness lasting &gt;20–30 minutes after removing device is a warning sign.">?</span></label><p class="field-hint">Skin determines how aggressive the orthosis can be. Fragile, grafted, ulcerated or insensate skin needs softer interfaces and more frequent review.</p><select id="skin"><option value="Normal/intact">Normal/intact</option><option value="Dry or fragile">Dry or fragile</option><option value="Scarred/grafted">Scarred/grafted</option><option value="Red pressure area">Red pressure area</option><option value="Open wound/ulcer">Open wound/ulcer</option><option value="Infection concern">Infection concern</option></select></div>
+<div class="field"><label>Sensation / protective feeling <span class="help" title="10 g monofilament: inability to feel tested sites suggests loss of protective sensation.">?</span></label><p class="field-hint">Loss of protective sensation increases ulcer risk because the patient may not feel rubbing or pressure. Use monofilament where relevant.</p><select id="sensation"><option value="Normal">Normal</option><option value="Reduced">Reduced</option><option value="Absent/protective sensation lost">Absent/protective sensation lost</option><option value="Not tested">Not tested</option></select></div>
+<div class="field"><label>Functional limitation <span class="help" title="Examples: toe drag, knee buckling, cannot sit upright, cannot open hand, cannot tolerate shoes.">?</span></label><p class="field-hint">Write what the patient cannot do safely or comfortably. Orthoses should be prescribed for function, not only deformity.</p><textarea id="function" placeholder="Describe walking, transfers, hand use, sitting, ADLs"></textarea></div>
+</div></div></div><div class="actions"><button class="btn btn-primary" onclick="switchTab('rom')">Next: ROM & Strength →</button></div></div>
+<div id="rom-tab" class="tab-panel"><div class="form-section"><div class="section-header"><span class="num">4</span>Range of Motion</div><div class="section-body"><p class="teach"><strong>How to record ROM:</strong> Record degrees, side and whether movement is active/passive. Check whether the limitation is fixed, painful, spastic or flexible. Paediatric patients often have more range and more ligament laxity, so interpret values with age and function.</p><div class="form-grid"><div class="field"><label>Cervical ROM (degrees) <span class="help" title="Cervical ROM varies: flexion/extension about 45°, rotation about 60–80°, side-flexion about 45°. Check neurological symptoms and trauma precautions first.">?</span></label><p class="field-hint">Measure with a goniometer where possible. Record passive range and note if movement is painful, spastic, fixed or flexible.</p><input type="number" id="rom_cervical" placeholder="Enter degrees" oninput="updateLiveConflicts()"><div class="norm"><strong>Normal / reference:</strong> Cervical ROM varies: flexion/extension about 45°, rotation about 60–80°, side-flexion about 45°. Check neurological symptoms and trauma precautions first.</div></div><div class="field"><label>Thoracolumbar flexion/extension (degrees) <span class="help" title="Spinal ROM is highly variable. Record pain, direction of restriction, neurological symptoms and functional limitation rather than relying on one normal value. Red flags override orthotic prescription.">?</span></label><p class="field-hint">Measure with a goniometer where possible. Record passive range and note if movement is painful, spastic, fixed or flexible.</p><input type="number" id="rom_spine_flex" placeholder="Enter degrees" oninput="updateLiveConflicts()"><div class="norm"><strong>Normal / reference:</strong> Spinal ROM is highly variable. Record pain, direction of restriction, neurological symptoms and functional limitation rather than relying on one normal value. Red flags override orthotic prescription.</div></div><div class="field"><label>Lateral flexion/rotation (degrees) <span class="help" title="Spinal ROM is highly variable. Record pain, direction of restriction, neurological symptoms and functional limitation rather than relying on one normal value. Red flags override orthotic prescription.">?</span></label><p class="field-hint">Measure with a goniometer where possible. Record passive range and note if movement is painful, spastic, fixed or flexible.</p><input type="number" id="rom_spine_flex" placeholder="Enter degrees" oninput="updateLiveConflicts()"><div class="norm"><strong>Normal / reference:</strong> Spinal ROM is highly variable. Record pain, direction of restriction, neurological symptoms and functional limitation rather than relying on one normal value. Red flags override orthotic prescription.</div></div><div class="field"><label>Hip extension screen (degrees) <span class="help" title="Adult hip extension: about 10–20°. Loss of extension causes anterior pelvic tilt, lumbar compensation and crouch/short stride. Paediatric hip flexion contracture affects standing and gait development.">?</span></label><p class="field-hint">Measure with a goniometer where possible. Record passive range and note if movement is painful, spastic, fixed or flexible.</p><input type="number" id="rom_hip_ext" placeholder="Enter degrees" oninput="updateLiveConflicts()"><div class="norm"><strong>Normal / reference:</strong> Adult hip extension: about 10–20°. Loss of extension causes anterior pelvic tilt, lumbar compensation and crouch/short stride. Paediatric hip flexion contracture affects standing and gait development.</div></div><div class="field"><label>Shoulder/trunk balance screen (degrees) <span class="help" title="Adult shoulder abduction: about 180°. Reduced range changes positioning and orthosis trim lines.">?</span></label><p class="field-hint">Measure with a goniometer where possible. Record passive range and note if movement is painful, spastic, fixed or flexible.</p><input type="number" id="rom_shoulder_abd" placeholder="Enter degrees" oninput="updateLiveConflicts()"><div class="norm"><strong>Normal / reference:</strong> Adult shoulder abduction: about 180°. Reduced range changes positioning and orthosis trim lines.</div></div></div></div></div><div class="form-section"><div class="section-header"><span class="num">5</span>Muscle Strength</div><div class="section-body"><p class="teach"><strong>MRC grading reminder:</strong> 0 no contraction, 1 flicker, 2 moves gravity eliminated, 3 against gravity, 4 against resistance, 5 normal. For children, use play/functional tasks and compare sides.</p><div class="form-grid"><div class="field"><label>Trunk flexors strength <span class="help" title="MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.">?</span></label><p class="field-hint">Grade the muscle group using MRC 0–5. In paediatric patients, combine manual testing with functional observation because cooperation and developmental stage affect reliability.</p><select id="str_trunk_flexors" onchange="updateLiveConflicts()"><option value="Not tested">Not tested</option><option value="0/5">0/5</option><option value="1/5">1/5</option><option value="2/5">2/5</option><option value="3/5">3/5</option><option value="4/5">4/5</option><option value="5/5">5/5</option></select><div class="norm"><strong>Normal / reference:</strong> MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.</div></div><div class="field"><label>Trunk extensors strength <span class="help" title="MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.">?</span></label><p class="field-hint">Grade the muscle group using MRC 0–5. In paediatric patients, combine manual testing with functional observation because cooperation and developmental stage affect reliability.</p><select id="str_trunk_extensors" onchange="updateLiveConflicts()"><option value="Not tested">Not tested</option><option value="0/5">0/5</option><option value="1/5">1/5</option><option value="2/5">2/5</option><option value="3/5">3/5</option><option value="4/5">4/5</option><option value="5/5">5/5</option></select><div class="norm"><strong>Normal / reference:</strong> MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.</div></div><div class="field"><label>Hip flexors strength <span class="help" title="MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.">?</span></label><p class="field-hint">Grade the muscle group using MRC 0–5. In paediatric patients, combine manual testing with functional observation because cooperation and developmental stage affect reliability.</p><select id="str_hip_flexors" onchange="updateLiveConflicts()"><option value="Not tested">Not tested</option><option value="0/5">0/5</option><option value="1/5">1/5</option><option value="2/5">2/5</option><option value="3/5">3/5</option><option value="4/5">4/5</option><option value="5/5">5/5</option></select><div class="norm"><strong>Normal / reference:</strong> MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.</div></div><div class="field"><label>Hip extensors strength <span class="help" title="MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.">?</span></label><p class="field-hint">Grade the muscle group using MRC 0–5. In paediatric patients, combine manual testing with functional observation because cooperation and developmental stage affect reliability.</p><select id="str_hip_extensors" onchange="updateLiveConflicts()"><option value="Not tested">Not tested</option><option value="0/5">0/5</option><option value="1/5">1/5</option><option value="2/5">2/5</option><option value="3/5">3/5</option><option value="4/5">4/5</option><option value="5/5">5/5</option></select><div class="norm"><strong>Normal / reference:</strong> MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.</div></div><div class="field"><label>Upper limb neurological screen strength <span class="help" title="MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.">?</span></label><p class="field-hint">Grade the muscle group using MRC 0–5. In paediatric patients, combine manual testing with functional observation because cooperation and developmental stage affect reliability.</p><select id="str_upper_limb_neurological_screen" onchange="updateLiveConflicts()"><option value="Not tested">Not tested</option><option value="0/5">0/5</option><option value="1/5">1/5</option><option value="2/5">2/5</option><option value="3/5">3/5</option><option value="4/5">4/5</option><option value="5/5">5/5</option></select><div class="norm"><strong>Normal / reference:</strong> MRC strength grading: 0 = no contraction, 1 = flicker only, 2 = movement possible with gravity removed, 3 = movement against gravity, 4 = movement against resistance but weaker than normal, 5 = normal power. In children, compare with age, cooperation and the opposite side; functional observation may be more reliable than isolated manual testing.</div></div></div></div></div><div class="actions"><button class="btn btn-outline" onclick="switchTab('assessment')">← Back</button><button class="btn btn-primary" onclick="switchTab('measure')">Next: Measurements →</button></div></div>
+<div id="measure-tab" class="tab-panel"><div class="form-section"><div class="section-header"><span class="num">6</span>Measurements & Prescription Notes</div><div class="section-body"><p class="teach"><strong>Measurement reminder:</strong> Use consistent landmarks, document units, side and patient position. In children, build in growth allowance and schedule review because fit changes quickly.</p><div class="form-grid"><div class="field"><label>Waist circumference <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_waist_circumference" placeholder="mm / degrees / note"></div><div class="field"><label>Chest circumference <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_chest_circumference" placeholder="mm / degrees / note"></div><div class="field"><label>Xiphoid to pubis <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_xiphoid_to_pubis" placeholder="mm / degrees / note"></div><div class="field"><label>Sternal notch to symphysis <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_sternal_notch_to_symphysis" placeholder="mm / degrees / note"></div><div class="field"><label>Axilla clearance <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_axilla_clearance" placeholder="mm / degrees / note"></div><div class="field"><label>Pelvic width <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_pelvic_width" placeholder="mm / degrees / note"></div><div class="field"><label>Curve apex level <span class="help" title="Use the same landmarks every time. Mark bony landmarks where possible and record side, position and units.">?</span></label><p class="field-hint">Record the measurement clearly and consistently. For paediatric patients, allow for growth, repeat measurements at review, and document the position used during measurement.</p><input type="text" id="meas_curve_apex_level" placeholder="mm / degrees / note"></div></div><div class="field"><label>Manual prescription notes / special instructions <span class="help" title="Clear notes prevent workshop errors.">?</span></label><p class="field-hint">Use this for special fabrication instructions, consultant requests, patient preference or warnings to the technician.</p><textarea id="manual_notes" placeholder="Any instruction not captured by the form"></textarea></div></div></div><div class="actions"><button class="btn btn-outline" onclick="switchTab('rom')">← Back</button><button class="btn btn-secondary" onclick="generateJobCard()">Generate Job Card</button></div></div>
+<div id="jobcard-tab" class="tab-panel"><div id="jobcard-empty" class="form-section"><div class="section-header"><span class="num">7</span>Job Card</div><div class="section-body"><p class="teach">Complete the assessment, ROM/strength and measurements, then click Generate Job Card. The job card will include device selection, materials, warnings, fitting checklist and clinical rationale.</p></div></div><div id="jobcard-output"></div><div class="actions" id="jobcard-actions" style="display:none"><button class="btn btn-outline" onclick="window.print()">Print Job Card</button><button class="btn btn-secondary" onclick="downloadJobCard()">Download Job Card HTML</button></div></div>
+</div><script>
+const CHAPTER=13; const CHAPTER_TITLE='Spinal Orthoses';
+function v(id){const e=document.getElementById(id);return e?e.value:''}function checkedVals(){return Array.from(document.querySelectorAll('.finding:checked')).map(x=>x.value)}
+function switchTab(name){
+  const target=document.getElementById(name+'-tab');
+  if(!target){ console.warn('Tab not found:', name); return; }
+  document.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  target.classList.add('active');
+  const tabMap={assessment:0,rom:1,measure:2,jobcard:3};
+  const tabs=document.querySelectorAll('.tab');
+  if(tabs[tabMap[name]]) tabs[tabMap[name]].classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function add(arr,x){if(!arr.includes(x))arr.push(x)}
+function getMuscleGrades(){
+  var DB={"str_tibialis_anterior":{"n":"Tibialis anterior","a":"lifts the foot upward in swing phase (dorsiflexion)","g":{"0/5":["No contraction at all — complete foot drop.","PRESCRIBE: Solid AFO or carbon fibre AFO holding ankle at 90°. Patient cannot clear toes — foot will drag on every step without the AFO. D-ring + toe-raising spring if calliper is used.","PRESCRIBE: Solid DAFO or AFO. No active dorsiflexion at all. Check neurological cause. Growth allowance essential. Review every 3–4 months."],"1/5":["Flicker of contraction only — no functional foot lift.","PRESCRIBE: AFO with dorsiflexion assist (posterior leaf spring or articulated AFO with dorsiflexion assist band). Foot will drag without it.","PRESCRIBE: DAFO or hinged AFO with dorsiflexion assist. Functionally the same as 0/5 for walking. Growth allowance."],"2/5":["Can move foot upward only when lying flat — cannot lift against gravity when standing.","PRESCRIBE: Posterior leaf spring AFO or articulated AFO with dorsiflexion assist. Will have foot drop pattern on all inclines and stairs.","PRESCRIBE: DAFO or hinged AFO. Gravity-eliminated function only — foot drop in gait. Monitor for equinus developing."],"3/5":["Lifts foot against gravity but cannot resist any added resistance — borderline functional.","PRESCRIBE: Posterior leaf spring AFO. Can clear foot on flat ground but will fatigue and drop foot on hills, stairs or over longer distances. Review frequently.","PRESCRIBE: Hinged AFO with dorsiflexion stop. Against gravity only — will tire. Check if strength is improving with therapy."],"4/5":["Moves against resistance but weaker than normal side — mild weakness.","CONSIDER: Posterior leaf spring or functional footwear modification. May manage without AFO on flat surfaces but monitor for fatigue and deterioration.","CONSIDER: Lightweight AFO or supportive footwear. Compare with age-matched norms and opposite side."]}},"str_gastrocnemius_soleus":{"n":"Gastrocnemius / Soleus (calf)","a":"push-off power at toe-off (plantarflexion)","g":{"0/5":["No push-off power at all — cannot rise onto toes.","PRESCRIBE: Rocker sole mandatory to roll the foot forward without needing push-off. SACH heel for shock absorption. Expect slower gait and higher energy cost. No single-leg heel rise possible.","PRESCRIBE: Rocker sole. No active push-off. Assess neurological cause. Monitor for crouch gait if AFO holds ankle too far into dorsiflexion."],"1/5":["Trace contraction — no functional push-off.","PRESCRIBE: Rocker sole. If AFO is used, set ankle at 5–10° plantarflexion rather than neutral 90° to simulate some push-off effect.","PRESCRIBE: Rocker sole. Watch for crouched gait pattern."],"2/5":["Can plantarflex lying flat but cannot push off when standing.","PRESCRIBE: Rocker sole. AFO if used: set in slight plantarflexion. Cannot perform single-leg heel rise.","PRESCRIBE: Rocker sole. DAFO if ankle also unstable."],"3/5":["Can push against gravity but cannot complete repetitive single-leg heel rises.","PRESCRIBE: Rocker sole to supplement push-off power. If AFO used — check it is not blocking too much plantarflexion or push-off will be further reduced.","PRESCRIBE: Rocker sole supplementation. Monitor whether AFO is interfering with available push-off."],"4/5":["Weaker than normal — may not sustain repetitive heel rises over distance.","CONSIDER: Rocker sole for longer distances or community walking. Unlikely to need AFO for this alone.","CONSIDER: Rocker sole. Monitor with physiotherapy."]}},"str_tibialis_posterior":{"n":"Tibialis posterior","a":"controls the arch and inverts the heel — prevents the foot rolling inward","g":{"0/5":["No contraction — arch and hindfoot have no dynamic support.","PRESCRIBE: Extended medial heel counter. Medial wedge. UCBL-type insole or articulated AFO with medial trim line. Progressive collapse into severe flat foot (PTTD) will occur without support. REFER urgently if valgus deformity is progressing.","PRESCRIBE: UCBL or DAFO. Severe flat foot collapse risk. Monitor arch development. Review every 3 months."],"1/5":["Trace only — arch will collapse under body weight.","PRESCRIBE: Medial wedge, extended medial heel counter, UCBL insole or AFO. Must prevent progressive valgus collapse.","PRESCRIBE: DAFO with medial posting. Prevent fixed valgus deformity from developing."],"2/5":["Some movement lying flat but insufficient for weight-bearing arch control.","PRESCRIBE: Medial posting insole, extended medial counter, UCBL or AFO with medial trim line. Will collapse under load without support.","PRESCRIBE: DAFO with medial posting. Review in 3 months."],"3/5":["Against gravity — borderline, will fatigue under prolonged load.","PRESCRIBE: Medial arch insole, medial heel wedge, firm heel counter. Monitor for progressive valgus collapse over time.","PRESCRIBE: Medial posting insole and footwear with firm counter. Review every 3–6 months."],"4/5":["Mild weakness — some fatigue on prolonged standing or walking.","PRESCRIBE: Medial posting insole and supportive footwear. Monitor.","PRESCRIBE: Arch support insole. Monitor."]}},"str_peroneals":{"n":"Peroneals (peroneus longus and brevis)","a":"evert the foot and stabilise the lateral ankle against inversion sprains","g":{"0/5":["No contraction — no lateral ankle stability at all.","PRESCRIBE: Lateral heel flare, high ankle support, lateral wedge. AFO with lateral trim line if recurrent inversion sprains are occurring. High risk of repeated ankle sprains and lateral ligament injury.","PRESCRIBE: AFO or DAFO with lateral support. Assess for neurological cause. High ankle sprain risk."],"1/5":["Trace only — no functional lateral stability.","PRESCRIBE: Lateral heel flare, high-top footwear, lateral wedge. AFO if instability is causing repeated sprains.","PRESCRIBE: DAFO with lateral support. High-top footwear."],"2/5":["Movement possible lying flat only — cannot stabilise against inversion under load.","PRESCRIBE: Lateral wedge, ankle support, high-top footwear or AFO.","PRESCRIBE: DAFO or AFO. High-top footwear."],"3/5":["Against gravity — borderline stability on uneven terrain.","PRESCRIBE: Lateral wedge, supportive footwear, lace-up ankle support or brace for uneven ground.","PRESCRIBE: Lateral posting and supportive footwear. Monitor."],"4/5":["Mild weakness — instability on uneven terrain or during sport.","PRESCRIBE: Lateral posting insole, supportive footwear. Lace-up ankle brace for sport.","PRESCRIBE: Lateral posting. Monitor."]}},"str_plantarflexors":{"n":"Plantarflexors (general push-off)","a":"propel the body forward at toe-off","g":{"0/5":["No push-off — complete loss of plantarflexion power.","PRESCRIBE: Rocker sole mandatory. SACH heel. Expect significantly slower gait and high energy cost.","PRESCRIBE: Rocker sole. SACH heel. Assess neurological cause."],"1/5":["Trace only.","PRESCRIBE: Rocker sole. AFO set in slight plantarflexion to assist rollover.","PRESCRIBE: Rocker sole. Monitor."],"2/5":["Gravity-eliminated — no functional heel rise.","PRESCRIBE: Rocker sole. Consider AFO set in plantarflexion.","PRESCRIBE: Rocker sole."],"3/5":["Against gravity — cannot sustain repetitive heel rise.","PRESCRIBE: Rocker sole to supplement push-off. Monitor fatigue.","PRESCRIBE: Rocker sole."],"4/5":["Mild weakness.","CONSIDER: Rocker sole for longer distances. Monitor.","CONSIDER: Rocker sole. Monitor."]}},"str_hip_flexors":{"n":"Hip flexors (iliopsoas / rectus femoris)","a":"swing the leg forward during gait","g":{"0/5":["No hip flexion — cannot advance the leg in swing.","PRESCRIBE: KAFO or HKAFO with hip joint. Patient will need to hike the pelvis or circumduct to advance the limb. Reciprocating gait orthosis (RGO) may be appropriate if bilateral. Gait training essential.","PRESCRIBE: HKAFO or RGO depending on neurological level. Assess developmental stage. Standing frame initially."],"1/5":["Trace — no functional swing phase.","PRESCRIBE: KAFO/HKAFO. Hip hike or circumduction pattern expected.","PRESCRIBE: HKAFO. Reciprocating gait orthosis consideration."],"2/5":["Gravity-eliminated — cannot clear limb against body weight.","PRESCRIBE: KAFO with hip extension stop. Gait re-training required.","PRESCRIBE: HKAFO or KAFO."],"3/5":["Against gravity — manages on flat but struggles on slopes and stairs.","PRESCRIBE: AFO addressing ankle. Assess whether hip extension stop or KAFO also needed. Gait training.","PRESCRIBE: AFO. Assess hip control. Gait training."],"4/5":["Mild weakness.","CONSIDER: AFO or footwear as needed. Monitor gait.","CONSIDER: Monitor with physiotherapy."]}},"str_hip_extensors":{"n":"Hip extensors (gluteus maximus / hamstrings)","a":"stabilise the hip in stance and drive the body forward","g":{"0/5":["No hip extension — trunk will jackknife forward in stance. Severe fall risk.","PRESCRIBE: KAFO or HKAFO. Patient will use trunk extension to compensate, leaning back hard to lock the hip. High fall risk on any uneven surface.","PRESCRIBE: HKAFO or standing frame. High priority for postural control."],"1/5":["Trace only.","PRESCRIBE: KAFO or HKAFO. Expect forward trunk lean.","PRESCRIBE: HKAFO. Standing frame for younger children."],"2/5":["Gravity-eliminated.","PRESCRIBE: KAFO or AFO with floor-reaction effect to push knee into extension via ground reaction.","PRESCRIBE: KAFO. Assess for reciprocating gait orthosis."],"3/5":["Against gravity — borderline for slow level walking.","PRESCRIBE: Floor-reaction AFO to assist knee extension via ground reaction. Monitor on ramps and stairs.","PRESCRIBE: Floor-reaction AFO. Monitor."],"4/5":["Mild weakness.","CONSIDER: Supportive footwear. Monitor gait on fatigue.","CONSIDER: Monitor with physiotherapy."]}},"str_hip_abductors":{"n":"Hip abductors (gluteus medius / minimus)","a":"prevent the pelvis from dropping when standing on one leg (Trendelenburg)","g":{"0/5":["No abductor function — pelvis drops to the opposite side with every step (positive Trendelenburg sign).","PRESCRIBE: Hip abduction orthosis or KAFO/HKAFO if combined weakness. Refer for gait training. Very high energy cost and fall risk on uneven ground.","PRESCRIBE: Hip abduction orthosis. Assess for DDH or neurological cause. HKAFO if lower limb control also affected."],"1/5":["Trace.","PRESCRIBE: KAFO/HKAFO or hip abduction brace depending on cause and extent of weakness.","PRESCRIBE: Hip abduction orthosis."],"2/5":["Gravity-eliminated.","PRESCRIBE: KAFO or hip abduction orthosis. Cannot stabilise pelvis in single-leg stance.","PRESCRIBE: Hip abduction orthosis. Assess DDH."],"3/5":["Against gravity — mild Trendelenburg on testing.","CONSIDER: Lateral trunk lean compensation likely. Treat at the hip rather than foot/ankle. Monitor.","CONSIDER: Hip orthosis if significant. Monitor with physiotherapy."],"4/5":["Mild weakness — slight Trendelenburg on fatigue.","CONSIDER: Strengthening. Monitor.","CONSIDER: Strengthening. Monitor."]}},"str_hip_adductors":{"n":"Hip adductors","a":"control medial limb alignment and scissoring in gait","g":{"0/5":["No adductor control — limb falls into abduction uncontrolled.","PRESCRIBE: Hip orthosis with abduction control. HKAFO if bilateral. Scissoring from spasticity is the opposite problem — note which applies.","PRESCRIBE: Hip abduction orthosis. Assess for CP scissoring (opposite problem — spastic adductors) vs flaccid abduction."],"1/5":["Trace.","PRESCRIBE: Hip orthosis with medial control.","PRESCRIBE: Hip orthosis."],"2/5":["Gravity-eliminated.","PRESCRIBE: KAFO/HKAFO if combined lower limb weakness.","PRESCRIBE: Hip orthosis. Assess neurological cause."],"3/5":["Against gravity.","CONSIDER: Monitor alignment. AFO or KAFO if knee also affected.","CONSIDER: Monitor."],"4/5":["Mild.","CONSIDER: Monitor. No device likely needed for this alone.","CONSIDER: Monitor."]}},"str_quadriceps":{"n":"Quadriceps (knee extensors)","a":"lock the knee in stance and control knee flexion during loading response","g":{"0/5":["No knee extension — knee buckles immediately under body weight.","PRESCRIBE: KAFO with locked knee joint for stance phase. The patient cannot stand or walk safely without it. Teach swing-through or reciprocal gait pattern. HIGH FALL RISK without KAFO.","PRESCRIBE: KAFO mandatory. Standing frame initially for younger children. Assess neurological level."],"1/5":["Trace — no functional knee control.","PRESCRIBE: KAFO with knee lock. Locking mechanism chosen based on activity level and transfer ability.","PRESCRIBE: KAFO. Standing frame first. Assess level and prognosis."],"2/5":["Gravity-eliminated — can move knee in lying but buckles on loading.","PRESCRIBE: KAFO. If strength is improving, may later progress to stance-control KAFO (SCKAFO) which locks in stance and frees in swing.","PRESCRIBE: KAFO mandatory."],"3/5":["Against gravity — borderline functional for slow level walking but buckles on stairs and ramps.","PRESCRIBE: Floor-reaction AFO (uses ground reaction force to push knee into extension). Or KAFO if floor-reaction AFO insufficient. Assess carefully on ramps and stairs.","PRESCRIBE: Floor-reaction AFO or KAFO. Monitor closely on uneven surfaces."],"4/5":["Mild weakness — knee may give on stairs or with fatigue.","CONSIDER: Knee sleeve or unloader brace. Floor-reaction AFO if ankle also weak.","CONSIDER: Knee support. Monitor."]}},"str_hamstrings":{"n":"Hamstrings (knee flexors)","a":"decelerate the leg in swing and prevent knee hyperextension in stance","g":{"0/5":["No hamstring function — knee snaps into hyperextension (recurvatum) in stance.","PRESCRIBE: AFO set in 5° dorsiflexion. This uses the ground reaction force to flex the knee and prevent hyperextension. Or KAFO with a posterior hyperextension stop. Monitor for progressive recurvatum.","PRESCRIBE: AFO in dorsiflexion or KAFO with hyperextension stop. Monitor recurvatum closely."],"1/5":["Trace.","PRESCRIBE: AFO in dorsiflexion or KAFO hyperextension stop.","PRESCRIBE: AFO in dorsiflexion."],"2/5":["Gravity-eliminated.","PRESCRIBE: AFO in dorsiflexion or KAFO with hyperextension stop.","PRESCRIBE: AFO in dorsiflexion."],"3/5":["Against gravity — risk of recurvatum under load or fatigue.","PRESCRIBE: AFO in slight dorsiflexion. Monitor for recurvatum on fatigue.","PRESCRIBE: Monitor recurvatum. AFO if needed."],"4/5":["Mild weakness.","CONSIDER: Monitor for recurvatum on fatigue. Footwear modification.","CONSIDER: Monitor."]}},"str_trunk_control":{"n":"Trunk control / core stability","a":"maintain upright trunk posture in sitting and standing","g":{"0/5":["No trunk control — cannot sit unsupported. Will fall to one side or collapse forward.","PRESCRIBE: Full trunk support system — contoured seat, anterior chest support, lateral trunk supports, pelvic belt. Head support if head control also absent. Stabilise pelvis first, then trunk, then head.","PRESCRIBE: Custom moulded seat or seating system with full trunk and pelvic support. Spinal orthosis (TLSO) if upright standing is a goal. Urgent seating review."],"1/5":["Trace — cannot maintain any sitting posture.","PRESCRIBE: Full trunk support. Anterior chest support. Possibly tilt-in-space seating to reduce demand.","PRESCRIBE: Full seating support. Tilt-in-space."],"2/5":["Some movement but cannot maintain against gravity.","PRESCRIBE: Anterior trunk support, lateral supports, adjusted seat angle.","PRESCRIBE: Moulded seating system with trunk supports."],"3/5":["Can sit upright briefly but fatigues.","PRESCRIBE: Lateral trunk supports, anterior chest strap for longer sitting. LSO or TLSO may help for standing.","PRESCRIBE: Trunk supports. Monitor fatigue."],"4/5":["Mild weakness — tires with prolonged sitting or standing.","CONSIDER: Lumbar support in seating. LSO for prolonged standing.","CONSIDER: Seating adjustment. LSO if needed."]}},"str_trunk_flexors":{"n":"Trunk flexors (abdominals)","a":"support the anterior spine and control trunk in flexion","g":{"0/5":["No abdominal function — spine has no anterior support. Hyperlordosis will develop.","PRESCRIBE: LSO or TLSO corset mandatory for all upright activities. Teach log-roll technique for bed transfers.","PRESCRIBE: TLSO or spinal orthosis. Moulded seating support. Respiratory function check."],"1/5":["Trace.","PRESCRIBE: LSO/TLSO for all upright activities.","PRESCRIBE: TLSO. Seating support."],"2/5":["Gravity-eliminated.","PRESCRIBE: Spinal orthosis essential for any upright activities.","PRESCRIBE: Spinal orthosis for sitting and standing."],"3/5":["Against gravity.","PRESCRIBE: LSO for prolonged upright activities and to prevent fatigue-related posture collapse.","PRESCRIBE: LSO. Monitor posture."],"4/5":["Mild weakness.","CONSIDER: Supportive corset or LSO for prolonged standing.","CONSIDER: Lumbar support. Physiotherapy."]}},"str_trunk_extensors":{"n":"Trunk extensors (erector spinae / multifidus)","a":"hold the trunk upright against gravity — prevent forward collapse","g":{"0/5":["No extensor function — trunk collapses forward in sitting and standing.","PRESCRIBE: TLSO or LSO mandatory for all upright activity. Anterior trunk support in seating. Cannot stand without trunk orthosis.","PRESCRIBE: TLSO for upright. Moulded seating with anterior support. HIGH PRIORITY."],"1/5":["Trace.","PRESCRIBE: TLSO for all upright activities.","PRESCRIBE: TLSO. Moulded seating."],"2/5":["Gravity-eliminated.","PRESCRIBE: TLSO or chairback brace for any standing.","PRESCRIBE: TLSO."],"3/5":["Against gravity — can maintain posture briefly.","PRESCRIBE: LSO for upright activities. Frequent rest. Seating adjustments.","PRESCRIBE: LSO. Monitor posture."],"4/5":["Mild — tires with prolonged sitting or standing.","CONSIDER: LSO or lumbar support for prolonged sitting/standing.","CONSIDER: Lumbar support. Physiotherapy."]}},"str_hip_flexors_ch13":{"n":"Hip flexors (spinal screen)","a":"neurological screen for lumbosacral nerve root function (L2/L3)","g":{"0/5":["No hip flexion — suggests L2/L3 nerve root or cord lesion.","URGENT: absent hip flexion in spinal patient suggests significant neurological compromise. Document level. Medical review before definitive orthotic fitting. Protective spinal orthosis pending review.","URGENT: Medical review. Neurological level documentation. Protective orthosis."],"1/5":["Trace.","Possible neurological compromise at L2/L3. Document. Medical review.","Trace. Medical review required."],"2/5":["Partial function.","Partial L2/L3 function. Spinal orthosis and neurological monitoring.","Partial. Spinal orthosis. Monitor."],"3/5":["Against gravity.","Some L2/L3 function. Spinal orthosis appropriate. Document baseline.","Against gravity. Spinal orthosis. Document."],"4/5":["Mild weakness.","Mild. May be pain-inhibited. Spinal orthosis for symptoms.","Mild. Spinal orthosis. Monitor."]}},"str_hip_extensors_ch13":{"n":"Hip extensors (spinal screen)","a":"neurological screen for lumbosacral nerve root function (L4/L5/S1)","g":{"0/5":["No hip extension — suggests L4/L5/S1 neurological compromise.","URGENT: Major neurological compromise. Medical review. Protective spinal orthosis.","URGENT: Medical review. Neurological documentation."],"1/5":["Trace.","Possible L4/L5/S1 compromise. Document. Medical review.","Trace. Medical review."],"2/5":["Partial.","Partial function. Spinal orthosis. Monitor.","Partial. Spinal orthosis."],"3/5":["Against gravity.","Some function. Spinal orthosis appropriate.","Against gravity. Spinal orthosis."],"4/5":["Mild.","Mild — likely pain-inhibited. Spinal orthosis for symptoms.","Mild. Monitor."]}},"str_upper_limb_neurological_screen":{"n":"Upper limb neurological screen","a":"screen for cervical cord or nerve root compromise affecting upper limb","g":{"0/5":["Complete upper limb weakness — suggests cervical cord injury or severe myelopathy.","URGENT: Do not proceed with orthotics until medical review confirms neurological status and clearance. Cervical collar for protection pending review.","URGENT: Medical review before any orthotics. Cervical protection immediately."],"1/5":["Trace UL function.","Significant neurological compromise. Cervical collar and urgent medical review.","Trace. URGENT medical review."],"2/5":["Gravity-eliminated.","Partial neurological deficit. Cervical orthosis. Document level. Monitor.","Partial. Cervical orthosis and review."],"3/5":["Against gravity.","Some function. Cervical orthosis appropriate. Document and monitor.","Against gravity. Cervical collar. Monitor."],"4/5":["Mild.","Mild — possible radiculopathy. Cervical collar for symptoms. Monitor.","Mild. Cervical collar. Monitor."]}},"str_shoulder_stabilisers":{"n":"Shoulder stabilisers (rotator cuff)","a":"centre the humeral head and prevent subluxation","g":{"0/5":["No rotator cuff function — glenohumeral subluxation is occurring or imminent.","PRESCRIBE: Shoulder support/sling immediately. Arm trough in wheelchair seating. Avoid dependent arm positioning. Risk of stretch injury to brachial plexus with subluxation.","PRESCRIBE: Shoulder support. Arm trough in seating. Subluxation prevention critical."],"1/5":["Trace.","PRESCRIBE: Shoulder sling or support. Arm trough in seating.","PRESCRIBE: Shoulder support."],"2/5":["Gravity-eliminated.","PRESCRIBE: Shoulder support for upright. Cannot maintain reduction against gravity.","PRESCRIBE: Shoulder support."],"3/5":["Against gravity.","CONSIDER: Shoulder support for high-demand activities. Sling if pain present.","CONSIDER: Shoulder support as needed."],"4/5":["Mild weakness.","CONSIDER: Support for overhead work. Monitor.","CONSIDER: Monitor."]}},"str_elbow_flexors":{"n":"Elbow flexors (biceps / brachialis)","a":"bring the hand to the mouth and perform face-level ADLs","g":{"0/5":["No elbow flexion — cannot bring hand to mouth. Cannot feed self.","PRESCRIBE: Mobile arm support (MAS) or balanced forearm orthosis. Refer to OT for ADL equipment assessment. This is a high-priority functional deficit.","PRESCRIBE: MAS. OT referral for ADL aids."],"1/5":["Trace.","PRESCRIBE: MAS or powered elbow support.","PRESCRIBE: MAS."],"2/5":["Gravity-eliminated — can flex on a table surface only.","PRESCRIBE: MAS or balanced forearm orthosis. Cannot lift hand against gravity.","PRESCRIBE: MAS or balanced forearm orthosis."],"3/5":["Against gravity — can bring hand to mouth but fatigues quickly.","PRESCRIBE: MAS for prolonged use. Elbow support orthosis for sustained ADL tasks.","PRESCRIBE: MAS for prolonged activities."],"4/5":["Mild weakness.","CONSIDER: Functional elbow support for prolonged or heavy tasks.","CONSIDER: Monitor."]}},"str_elbow_extensors":{"n":"Elbow extensors (triceps)","a":"push up from a chair, extend arm to reach objects","g":{"0/5":["No elbow extension — cannot push up from chair. Transfer risk.","PRESCRIBE: Transfer training with carer essential. Wrist extension orthosis if wrist also weak. Powered wheelchair if shoulder also affected. HIGH TRANSFER RISK.","PRESCRIBE: Transfer training with carer. Wrist support if indicated."],"1/5":["Trace.","PRESCRIBE: Carer transfer training. Wrist support if indicated.","PRESCRIBE: Carer training. Wrist support."],"2/5":["Gravity-eliminated.","PRESCRIBE: Transfer training. Wrist support if needed.","PRESCRIBE: Transfer training."],"3/5":["Against gravity.","CONSIDER: Triceps assist orthosis for repeated push-up demands. Monitor transfers.","CONSIDER: Monitor transfers."],"4/5":["Mild.","CONSIDER: Monitor on fatigue. May tire with repeated push-ups.","CONSIDER: Monitor."]}},"str_wrist_extensors":{"n":"Wrist extensors (extensor carpi radialis)","a":"position the wrist for grip — without extension the hand cannot grip effectively","g":{"0/5":["No wrist extension — wrist drops into flexion. Grip is completely disabled.","PRESCRIBE: Cock-up wrist extension orthosis immediately. Set wrist at 20–30° extension. Static for rest and protection; dynamic wrist-hand orthosis for active rehabilitation. Cannot grip without this.","PRESCRIBE: Wrist extension splint. Static at rest, dynamic for activity."],"1/5":["Trace — wrist collapses into flexion under load.","PRESCRIBE: Wrist extension splint. Dynamic WHO if in active rehabilitation.","PRESCRIBE: Wrist extension splint."],"2/5":["Can extend on a flat surface only — collapses against gravity.","PRESCRIBE: Cock-up wrist splint for all upright activities and tasks.","PRESCRIBE: Wrist extension splint."],"3/5":["Against gravity — fatigues quickly with sustained use.","PRESCRIBE: Wrist support orthosis for sustained activities and tasks.","PRESCRIBE: Wrist support for activity."],"4/5":["Mild weakness — manages most tasks but fatigues.","CONSIDER: Wrist support for prolonged or heavy tasks.","CONSIDER: Wrist support as needed."]}},"str_wrist_flexors":{"n":"Wrist flexors","a":"assist power grip and flexion-force activities","g":{"0/5":["No wrist flexion — loss of power grip.","PRESCRIBE: Wrist splint in neutral. OT referral for ADL aids and equipment.","PRESCRIBE: Wrist splint. OT referral."],"1/5":["Trace.","PRESCRIBE: Wrist neutral splint. OT.","PRESCRIBE: Wrist splint."],"2/5":["Gravity-eliminated.","PRESCRIBE: Wrist support. OT ADL aids.","PRESCRIBE: Wrist support."],"3/5":["Against gravity.","CONSIDER: Wrist support for power tasks.","CONSIDER: Wrist support."],"4/5":["Mild.","CONSIDER: Monitor.","CONSIDER: Monitor."]}},"str_grip_strength":{"n":"Grip strength (overall hand function)","a":"hold objects and manage fastenings independently","g":{"0/5":["No grip — cannot hold anything or manage any fastening.","PRESCRIBE: All fastenings on device must be Velcro with large D-ring pull tabs. Resting hand splint to prevent contracture. OT referral for adapted equipment.","PRESCRIBE: Velcro with pull tabs. Resting splint. OT referral."],"1/5":["Trace — cannot grasp.","PRESCRIBE: Velcro pull tabs. Resting hand splint.","PRESCRIBE: Velcro. Resting splint."],"2/5":["Minimal grip.","PRESCRIBE: Velcro with large pull tabs. Assess carer need. OT.","PRESCRIBE: Velcro. OT."],"3/5":["Against gravity — weak grip.","PRESCRIBE: Velcro preferred on all devices. Cannot manage laces or small buckles.","PRESCRIBE: Velcro fastenings on all devices."],"4/5":["Mild weakness.","PRESCRIBE: Velcro preferred over lace. Monitor.","PRESCRIBE: Velcro preferred."]}},"str_intrinsic_hand_muscles":{"n":"Intrinsic hand muscles (lumbricals / interossei)","a":"fine pinch, pen grip, and preventing claw finger posture","g":{"0/5":["No intrinsic function — claw hand posture of ring and little fingers (MCP hyperextension + IP flexion).","PRESCRIBE: Anti-claw orthosis — MCP extension block splint to stop the clawing. OT referral for fine motor ADL assessment.","PRESCRIBE: Anti-claw orthosis. OT referral."],"1/5":["Trace.","PRESCRIBE: Anti-claw MCP block orthosis.","PRESCRIBE: Anti-claw orthosis."],"2/5":["Gravity-eliminated.","PRESCRIBE: Anti-claw orthosis under load.","PRESCRIBE: Anti-claw orthosis."],"3/5":["Against gravity.","CONSIDER: Lumbrical bar if clawing under load.","CONSIDER: Lumbrical bar if needed."],"4/5":["Mild.","CONSIDER: Functional splint for fine motor tasks.","CONSIDER: Monitor."]}},"str_muscle_function_distal_to_injury":{"n":"Muscle function distal to injury site","a":"screen neurovascular integrity distal to fracture or surgical site","g":{"0/5":["NO distal function — possible neurovascular compromise at or distal to injury.","URGENT: Do NOT fit orthosis until medical review confirms neurovascular status. Absent distal function after trauma requires immediate assessment for compartment syndrome, nerve or vascular injury.","URGENT: Medical review before any fitting. Document and escalate immediately."],"1/5":["Trace distal function.","Possible partial nerve injury. Document carefully. Medical review. Light protective device only pending review.","Trace. Medical review required before fitting."],"2/5":["Partial distal function.","Partial neurological deficit. Protective brace. Document as baseline. Refer.","Partial deficit. Protective device. Refer."],"3/5":["Against gravity distally.","Some function preserved. Protective brace as prescribed. Document baseline for future comparison.","Some function. Protective brace. Document."],"4/5":["Mild weakness distally.","Likely pain-inhibited rather than true weakness. Protective brace. Reassess after pain settles.","Likely pain-inhibited. Protective brace. Reassess."]}},"str_muscle_function_proximal_to_injury":{"n":"Muscle function proximal to injury","a":"assess strength proximal to the fracture or surgical site","g":{"0/5":["No proximal function.","PRESCRIBE: Proximal weakness must be accounted for in brace design. May need extended proximal trim lines or additional proximal support. Review weight-bearing prescription.","PRESCRIBE: Extended brace design. Review weight-bearing status."],"1/5":["Trace proximally.","PRESCRIBE: Adjust brace to compensate for absent proximal control.","PRESCRIBE: Adjust brace design."],"2/5":["Gravity-eliminated proximally.","PRESCRIBE: Significant proximal weakness — brace must compensate with extended proximal support.","PRESCRIBE: Extended brace."],"3/5":["Against gravity proximally.","PRESCRIBE: Some proximal control. Standard fracture brace may be appropriate with close monitoring.","PRESCRIBE: Standard brace with monitoring."],"4/5":["Mild proximally.","PRESCRIBE: Near normal proximal control. Fracture brace as prescribed.","PRESCRIBE: Standard fracture brace."]}},"str_grip_or_distal_motor_screen":{"n":"Grip / distal motor screen","a":"assess ability to operate the device fastenings independently","g":{"0/5":["No grip — cannot manage any fastening independently.","PRESCRIBE: All fastenings must be Velcro with D-ring pull tabs. Carer training for application and removal is mandatory. Document that patient cannot self-manage device.","PRESCRIBE: Velcro pull tabs. Carer application. Document."],"1/5":["Trace grip.","PRESCRIBE: Velcro with D-ring pull tab. Carer for application.","PRESCRIBE: Velcro pull tabs. Carer."],"2/5":["Minimal grip.","PRESCRIBE: Velcro with large pull tabs. Assess carer involvement.","PRESCRIBE: Velcro. Carer involvement."],"3/5":["Against gravity — can manage Velcro but not laces or small buckles.","PRESCRIBE: Velcro fastening on all devices. Cannot manage laces.","PRESCRIBE: Velcro fastenings."],"4/5":["Mild weakness.","PRESCRIBE: Velcro preferred over lace. Likely manages with effort.","PRESCRIBE: Velcro preferred."]}},"str_weight_bearing_tolerance":{"n":"Weight-bearing tolerance","a":"assess whether the limb can safely accept load","g":{"0/5":["Cannot accept any load — non-weight-bearing.","DO NOT LOAD: Protective brace only. No weight through limb until medically cleared.","NON-WEIGHT-BEARING: Protective device only."],"1/5":["Minimal tolerance — toe-touch only.","PRESCRIBE: Toe-touch weight-bearing. Crutches or walking frame essential.","PRESCRIBE: Toe-touch. Walking aid."],"2/5":["Partial tolerance.","PRESCRIBE: Partial weight-bearing as prescribed by medical team. Fracture brace with mobility aid.","PRESCRIBE: Partial weight-bearing as prescribed."],"3/5":["Moderate tolerance.","PRESCRIBE: Weight-bearing as tolerated. Fracture brace. Progress as pain and healing allow.","PRESCRIBE: Weight-bearing as tolerated. Progress gradually."],"4/5":["Near full tolerance.","PRESCRIBE: Full or near-full weight-bearing. Standard brace. Progress to normal activity.","PRESCRIBE: Full weight-bearing. Normal progression."]}},"str_functional_active_movement":{"n":"Active movement across burned area","a":"assess available AROM across burned or grafted joints","g":{"0/5":["No active movement across the burned area — contracture is imminent.","PRESCRIBE: Anti-contracture position splinting 24 hours per day. Position all affected joints in anti-contracture posture: wrist extension, MCPs flexed, IPs extended, thumb abducted (for hand burns); shoulder abduction and external rotation (for axilla); elbow extension (for antecubital); knee extension (for popliteal); ankle dorsiflexion (for Achilles).","PRESCRIBE: Anti-contracture splint 24 hours per day. Urgent. Pain management to allow positioning."],"1/5":["Trace — contracture risk is very high.","PRESCRIBE: Anti-contracture splinting. Analgesia to allow therapy and positioning. Daily therapy essential.","PRESCRIBE: Anti-contracture splint. Pain management. Daily therapy."],"2/5":["Minimal active movement.","PRESCRIBE: Dynamic splinting or serial casting to regain range. Night and rest splinting in anti-contracture position. Daily active therapy.","PRESCRIBE: Dynamic splint or serial cast. Night splint. Daily therapy."],"3/5":["Against gravity — some active movement.","PRESCRIBE: Active exercise. Resting splint at night and rest periods in anti-contracture position. Pressure garment when wound is sufficiently healed.","PRESCRIBE: Night splint. Active exercise. Pressure garment when stable."],"4/5":["Mild weakness — near normal but some restriction.","PRESCRIBE: Active therapy. Night splinting. Pressure garment for scar maturation.","PRESCRIBE: Night splinting. Pressure garment."]}},"str_opposing_muscle_group_strength":{"n":"Opposing muscle group (to the scar contracture direction)","a":"identify whether the muscle group opposing the contracture pull has sufficient strength","g":{"0/5":["No strength opposing the contracture force — scar pull is completely unopposed.","PRESCRIBE: Serial splinting or casting to progressively stretch the contracture. Anti-contracture position splinting between therapy sessions. The scar is pulling with no active resistance.","PRESCRIBE: Serial splinting/casting. Anti-contracture splint between sessions."],"1/5":["Trace opposing strength.","PRESCRIBE: Anti-contracture splinting. Serial casting if range not recovering.","PRESCRIBE: Anti-contracture splint. Serial casting."],"2/5":["Gravity-eliminated opposing strength.","PRESCRIBE: Dynamic splint to assist end-range stretch. Night splinting in anti-contracture position.","PRESCRIBE: Dynamic and night splinting."],"3/5":["Against gravity — some opposition to contracture.","PRESCRIBE: Dynamic splinting for end-range. Night splinting. Active exercises.","PRESCRIBE: Dynamic and night splint. Active exercises."],"4/5":["Near balanced strength.","PRESCRIBE: Night splinting. Pressure garment for scar management.","PRESCRIBE: Night splint. Pressure garment."]}},"str_hand_opening_strength":{"n":"Hand opening / finger extension strength","a":"open the hand against scar contracture pull","g":{"0/5":["Cannot open hand at all — contracture position is complete.","PRESCRIBE: Resting hand anti-contracture splint immediately: wrist 20–30° extension, MCPs 60–70° flexion, IPs fully extended, thumb widely abducted. Wear 24 hours in acute phase.","PRESCRIBE: Anti-contracture resting hand splint 24 hours per day."],"1/5":["Trace extension.","PRESCRIBE: Resting hand anti-contracture splint. Gentle PROM exercises.","PRESCRIBE: Resting hand splint."],"2/5":["Some opening.","PRESCRIBE: Dynamic extension splint for activity. Night resting splint in anti-contracture position.","PRESCRIBE: Dynamic splint and night splint."],"3/5":["Against gravity.","PRESCRIBE: Active exercises. Night resting splint. Pressure glove when wound is stable.","PRESCRIBE: Night splint. Pressure glove when stable."],"4/5":["Mild restriction.","PRESCRIBE: Pressure glove for scar management. Active exercises.","PRESCRIBE: Pressure glove."]}},"str_walking_standing_tolerance":{"n":"Walking / standing tolerance (burns patient)","a":"assess lower limb readiness for mobilisation and positioning planning","g":{"0/5":["Cannot stand or walk — bed positioning mandatory.","PRESCRIBE: Anti-contracture lower limb positioning splints. Foot drop splint if burns involve ankle/Achilles. Bed positioning with limb elevation.","PRESCRIBE: Positioning splints. Foot drop prevention splint."],"1/5":["Trace — cannot weight-bear.","PRESCRIBE: Foot drop prevention splint. Positioning in bed.","PRESCRIBE: Foot drop splint."],"2/5":["Minimal tolerance.","PRESCRIBE: Foot drop splint. Begin standing programme as medically stable.","PRESCRIBE: Foot drop splint. Standing frame when stable."],"3/5":["Against gravity.","PRESCRIBE: Protective footwear or AFO if burns on foot. Begin gait training.","PRESCRIBE: AFO if foot burns. Gait training."],"4/5":["Mild restriction.","PRESCRIBE: Protective footwear. Compression stockings if lower limb burns.","PRESCRIBE: Protective footwear. Compression."]}},"str_head_control":{"n":"Head control","a":"maintain upright head position for vision, swallowing and communication","g":{"0/5":["No head control — head falls without support. Swallowing and airway safety risk.","PRESCRIBE: Full headrest with lateral head supports immediately. Anterior head support if head falls forward. Tilt-in-space seating to assist with gravity. Refer for seating assessment URGENTLY.","PRESCRIBE: Full headrest and lateral head supports. Tilt-in-space. URGENT seating review."],"1/5":["Trace — cannot hold head up.","PRESCRIBE: Full headrest. Anterior support. Tilt-in-space.","PRESCRIBE: Full headrest. Tilt-in-space."],"2/5":["Momentary head lift only.","PRESCRIBE: Headrest with lateral supports. Tilt-in-space.","PRESCRIBE: Full headrest. Tilt."],"3/5":["Can hold head upright briefly — fatigues.","PRESCRIBE: Lateral head supports. Less tilt required. Monitor fatigue.","PRESCRIBE: Lateral supports. Monitor."],"4/5":["Mild — tires with sustained sitting.","CONSIDER: Headrest for longer journeys. Adjust seating back angle.","CONSIDER: Headrest. Back angle adjustment."]}},"str_pelvic_control":{"n":"Pelvic control and stability","a":"hold the pelvis in neutral for spinal alignment and equal weight distribution","g":{"0/5":["No pelvic control — pelvis collapses into posterior tilt, obliquity or rotation.","PRESCRIBE: Contoured seat base with pelvic positioning wedge. Pelvic belt mandatory. Lateral pelvic supports if obliquity present. ALWAYS position the pelvis first before adding trunk or head supports.","PRESCRIBE: Contoured seat, pelvic belt, lateral pelvic supports. Position pelvis first."],"1/5":["Trace.","PRESCRIBE: Pelvic belt. Contoured seat. Lateral pelvic blocks.","PRESCRIBE: Pelvic belt. Contoured seat."],"2/5":["Minimal.","PRESCRIBE: Contoured seat. Pelvic belt. Lateral blocks.","PRESCRIBE: Contoured seat. Pelvic belt."],"3/5":["Against gravity.","PRESCRIBE: Supportive cushion. Pelvic belt for community use.","PRESCRIBE: Pelvic belt. Supportive cushion."],"4/5":["Mild.","CONSIDER: Supportive cushion. Pelvic belt for longer outings.","CONSIDER: Supportive cushion."]}},"str_upper_limb_function":{"n":"Upper limb function (wheelchair propulsion and ADLs)","a":"self-propel wheelchair, operate controls, perform ADLs from seated position","g":{"0/5":["No upper limb function — cannot self-propel or operate controls.","PRESCRIBE: Powered wheelchair. Assess switch or joystick access method. Arm trough and tray for positioning. Carer for all device management.","PRESCRIBE: Powered wheelchair. Switch access assessment. Arm trough."],"1/5":["Trace.","PRESCRIBE: Powered chair. Switch access assessment. Arm trough.","PRESCRIBE: Powered chair. Arm trough."],"2/5":["Minimal.","PRESCRIBE: Powered or attendant-propelled chair. Arm support trough.","PRESCRIBE: Powered or attendant chair. Arm trough."],"3/5":["Against gravity.","CONSIDER: Lightweight manual chair on flat. Arm trough for positioning. Assess fatigue over distance.","CONSIDER: Lightweight chair. Arm trough. Fatigue assessment."],"4/5":["Mild weakness.","CONSIDER: Lightweight manual wheelchair. Monitor fatigue over longer distances.","CONSIDER: Lightweight chair. Monitor."]}},"str_lower_limb_positioning_control":{"n":"Lower limb positioning control (seating)","a":"maintain lower limbs in correct position in seating for pressure relief and alignment","g":{"0/5":["No lower limb control — legs fall into abnormal positions continuously.","PRESCRIBE: Foot straps, medial knee block, lateral thigh supports and footrest height adjustment. Consider moulded seat insert for complex positioning needs.","PRESCRIBE: Foot straps, medial knee block, lateral thigh supports. Moulded seat if complex."],"1/5":["Trace.","PRESCRIBE: Full lower limb positioning supports — foot straps, knee blocks.","PRESCRIBE: Full LL positioning supports."],"2/5":["Minimal.","PRESCRIBE: Foot straps. Knee blocks. Footrest height adjustment.","PRESCRIBE: LL positioning supports."],"3/5":["Against gravity.","PRESCRIBE: Foot straps. Monitor position drift during the day.","PRESCRIBE: Foot straps. Monitor."],"4/5":["Mild.","CONSIDER: Footrest height adjustment. Monitor position.","CONSIDER: Footrest adjustment."]}}};
+  var isKids=(document.getElementById('age_group')||{}).value&&(document.getElementById('age_group').value.toLowerCase().indexOf('paediatric')>-1);
+  var results=[];
+  document.querySelectorAll('select[id^="str_"]').forEach(function(sel){
+    var grade=sel.value;
+    if(!grade||grade==='Not tested'||grade==='5/5')return;
+    var id=sel.id;
+    var info=DB[id];
+    /* fallback: find by partial id match */
+    if(!info){Object.keys(DB).forEach(function(k){if(id.indexOf(k.replace('str_','').split('_')[0])>-1&&!info)info=DB[k];});}
+    var name=info?info.n:id.replace('str_','').replace(/_/g,' ');
+    var action=info?info.a:'muscle group';
+    var gradeData=info&&info.g[grade]?info.g[grade]:null;
+    var meaning   =gradeData?gradeData[0]:grade+' — reduced strength recorded.';
+    var implication=gradeData?(isKids?gradeData[2]:gradeData[1]):(isKids?'Compare with developmental norms and opposite side. Apply appropriate paediatric orthotic support.':'Assess functional impact. Device must compensate for this level of weakness.');
+    results.push({id:id,name:name,grade:grade,action:action,meaning:meaning,implication:implication});
+  });
+  return results;
+}
+function getStrengthLow(){return getMuscleGrades().map(function(m){return m.name;});}
+
+/* ═══════════════════════════════════════════════════════════════════
+   ROM ENGINE — reads ROM fields, interprets values, detects conflicts
+   Called from generateRules() and also live on ROM tab (Option C)
+   ═══════════════════════════════════════════════════════════════════ */
+
+function vn(id){ var e=document.getElementById(id); return e&&e.value!==''?parseFloat(e.value):null; }
+function vs(id){ var e=document.getElementById(id); return e?e.value:''; }
+
+/* ── THRESHOLDS ─────────────────────────────────────────────────────
+   Format: [adult_threshold, paeds_threshold, direction, label]
+   direction: 'below' = abnormal if value < threshold
+              'above' = abnormal if value > threshold
+   ──────────────────────────────────────────────────────────────────*/
+var ROM_THRESHOLDS = {
+  rom_ankle_df: {
+    name: 'Ankle dorsiflexion',
+    normal_adult: '10° (knee extended) / 20° (knee flexed)',
+    normal_paeds: '20–35° (infants/young children), approaching adult range by adolescence',
+    unit: '°',
+    levels: [
+      { max: -10, label: 'Severe equinus (>10° plantarflexed)',
+        adult: 'Fixed or severe equinus. Do NOT attempt to correct with footwear alone. Heel raise to accommodate fixed position. Solid AFO or HAFO if ankle can be held at 90°. Refer if surgical correction is being considered. Bespoke last required for footwear.',
+        paeds: 'Severe equinus in child. Assess whether fixed or dynamic (improves with sedation/sleep). Serial casting before orthotic management. If dynamic — hinged AFO with dorsiflexion stop. If fixed — accommodate position, do not force. URGENT orthopaedic review.' },
+      { max: 0,  label: 'Equinus (0° or less — cannot reach neutral)',
+        adult: 'Cannot achieve neutral ankle position. Heel raise required in footwear to accommodate. If flexible — hinged AFO with dorsiflexion stop set at maximum comfortable range. If rigid — solid AFO accommodating fixed position. Do not set AFO at 90° if joint cannot reach it.',
+        paeds: 'Equinus in child. Distinguish spastic (assess tone) from structural. Serial casting if flexible and improving. Hinged AFO with dorsiflexion stop if dynamic. Solid DAFO if structural. Night casting for stretch.' },
+      { max: 5,  label: 'Restricted dorsiflexion (1–5°)',
+        adult: 'Below functional range for normal gait (need >10°). Will have early heel rise and forefoot overload. Hinged AFO with plantarflexion stop at maximum comfortable range. Monitor forefoot pressure.',
+        paeds: 'Borderline restricted. If child is toe-walking, assess tone. If no spasticity — hinged AFO. If spastic — tone-aware DAFO. Night splint for stretch.' },
+      { max: 10, label: 'Mildly restricted dorsiflexion (6–10°)',
+        adult: 'Approaching normal but may have early heel rise on slopes and stairs. Consider hinged AFO with plantar stop. Monitor on inclines.',
+        paeds: 'Mildly restricted. Monitor. Hinged AFO if symptomatic.' },
+    ]
+  },
+  rom_ankle_pf: {
+    name: 'Ankle plantarflexion',
+    normal_adult: '45–50°',
+    normal_paeds: '45–55° (slightly more in young children)',
+    unit: '°',
+    levels: [
+      { max: 20, label: 'Severely restricted plantarflexion (<20°)',
+        adult: 'Very limited push-off available. Rocker sole to assist toe-off. AFO set in neutral — do not push into plantarflexion.',
+        paeds: 'Severely restricted. Rocker sole. Check for anterior capsule tightness or previous surgery.' },
+      { max: 35, label: 'Moderately restricted plantarflexion (20–35°)',
+        adult: 'Reduced push-off and gait efficiency. Rocker sole may help. AFO tuning note: do not over-dorsiflex.',
+        paeds: 'Moderate restriction. Monitor push-off in gait. Rocker sole if needed.' },
+    ]
+  },
+  rom_first_mtp_df: {
+    name: '1st MTP dorsiflexion (big toe joint)',
+    normal_adult: '60–70°',
+    normal_paeds: 'Sufficient for smooth rollover — pain-free',
+    unit: '°',
+    levels: [
+      { max: 20, label: 'Severe hallux rigidus (<20° — joint virtually fused)',
+        adult: 'PRESCRIBE: Toe-only rocker sole with apex IMMEDIATELY PROXIMAL to the 1st MTPJ. Rigid shank mandatory. Compensating heel piece mandatory. Stiff-soled footwear. Do not attempt passive stretching — joint is structurally blocked.',
+        paeds: 'Very restricted 1st MTP in child — assess for sesamoid pathology, osteochondrosis (Freiberg). Rocker sole. Refer for X-ray.' },
+      { max: 40, label: 'Moderate hallux rigidus (20–40°)',
+        adult: 'Significantly restricted. Toe-only rocker sole or stiff sole plate strongly recommended. Reduced push-off will increase energy cost and forefoot pain.',
+        paeds: 'Moderate restriction. Rocker sole or stiff sole. Assess for underlying pathology.' },
+      { max: 55, label: 'Mild hallux limitus (40–55°)',
+        adult: 'Mildly restricted. Stiff sole or mild rocker may help. Monitor for progression.',
+        paeds: 'Mild restriction. Stiff sole. Monitor.' },
+    ]
+  },
+  rom_subtalar_inv: {
+    name: 'Subtalar inversion',
+    normal_adult: '30–35°',
+    normal_paeds: 'Often more flexible — 35–45° in younger children',
+    unit: '°',
+    levels: [
+      { max: 10, label: 'Severely restricted inversion (<10°)',
+        adult: 'Cannot invert heel. Do NOT apply medial wedge — foot cannot move into correction. Accommodate in neutral. Check for fixed valgus deformity requiring bespoke last.',
+        paeds: 'Very restricted inversion in child. Assess for tarsal coalition (common cause). X-ray or CT may be needed. Accommodate — do not force correction.' },
+      { max: 20, label: 'Moderately restricted inversion (10–20°)',
+        adult: 'Limited inversion range — medial correction has limited effect. Modest medial posting acceptable. Monitor.',
+        paeds: 'Moderate restriction. Check for coalition. Modest medial posting if flexible component remains.' },
+    ]
+  },
+  rom_subtalar_ev: {
+    name: 'Subtalar eversion',
+    normal_adult: '10–20°',
+    normal_paeds: 'Often more — up to 20–25° in younger children',
+    unit: '°',
+    levels: [
+      { max: 5, label: 'Severely restricted eversion (<5°)',
+        adult: 'Cannot evert foot. High lateral border pressure risk — cavus or varus deformity likely fixed. Lateral wedge limited use if foot cannot move. Accommodate — cushion lateral border. Check for fixed varus requiring bespoke last.',
+        paeds: 'Very restricted eversion in child. Fixed varus foot. Accommodate. Refer for assessment.' },
+      { max: 10, label: 'Moderately restricted eversion (5–10°)',
+        adult: 'Limited eversion. Lateral border overloaded. Lateral cushioning insole. Modest lateral wedge if flexibility remains.',
+        paeds: 'Moderate restriction. Lateral cushioning. Monitor.' },
+    ]
+  },
+  rom_knee_flex: {
+    name: 'Knee flexion',
+    normal_adult: '135–140°',
+    normal_paeds: 'Adults values by adolescence. Infants often have >140°',
+    unit: '°',
+    levels: [
+      { max: 60, label: 'Severely restricted knee flexion (<60°)',
+        adult: 'Cannot achieve sitting position comfortably. Stairs very difficult. KAFO joint selection critical — must allow available range. Do not prescribe a joint with greater ROM than the patient has.',
+        paeds: 'Severe restriction. Assess cause. Serial casting if fixed flexion contracture. KAFO joint to available range only.' },
+      { max: 90, label: 'Restricted knee flexion (60–90°)',
+        adult: 'Stair climbing and sitting affected. KAFO/knee orthosis joint must allow available range. Avoid joints with stop beyond patient\'s range.',
+        paeds: 'Restricted. Serial casting if appropriate. Brace to available range.' },
+      { max: 110, label: 'Mildly restricted knee flexion (90–110°)',
+        adult: 'Mild restriction. Stair descent affected. Monitor. Note for KAFO joint selection.',
+        paeds: 'Mild restriction. Monitor. Serial casting if appropriate.' },
+    ]
+  },
+  rom_knee_ext: {
+    name: 'Knee extension / flexion contracture',
+    normal_adult: '0° (full extension)',
+    normal_paeds: 'Infants may have 5–10° flexion at birth — should resolve by walking age',
+    unit: '°',
+    levels_above: [
+      { min: 10, label: 'Fixed flexion contracture >10° — significant',
+        adult: 'Fixed flexion contracture. Cannot fully extend knee. KAFO must accommodate contracture — do not set knee joint at 0° extension if patient cannot achieve it. Serial casting to reduce contracture before definitive brace. Document exact range.',
+        paeds: 'Fixed flexion in child. Serial casting urgently before it becomes structural. If post-surgical — physiotherapy. KAFO to available range.' },
+      { min: 5,  label: 'Fixed flexion contracture 5–10°',
+        adult: 'Moderate contracture. Set KAFO joint to accommodate 5° if casting cannot correct. Monitor progression.',
+        paeds: 'Moderate contracture. Serial casting. Monitor.' },
+    ],
+    levels_below_negative: [
+      { max: -5, label: 'Hyperextension (recurvatum) >5°',
+        adult: 'Genu recurvatum. High risk of progressive damage to posterior capsule and ligaments. AFO set in 5° dorsiflexion to use ground reaction to flex knee and prevent recurvatum. Or KAFO with posterior hyperextension stop.',
+        paeds: 'Recurvatum in child. Assess ligamentous laxity vs neurological cause. AFO in dorsiflexion if neurological. KAFO with hyperextension stop if structural.' },
+    ]
+  },
+  rom_hip_flex: {
+    name: 'Hip flexion',
+    normal_adult: '120–125°',
+    normal_paeds: 'Infants up to 140°. Adolescents approaching adult range.',
+    unit: '°',
+    levels: [
+      { max: 70, label: 'Severely restricted hip flexion (<70°)',
+        adult: 'Cannot sit at 90°. Seating system must be reclined. AFO/KAFO trim lines and joint selection must account for limited hip flexion. Standing posture will show anterior trunk lean compensation.',
+        paeds: 'Severe restriction. Seating reclined. KAFO joint selection to available range. Physiotherapy.' },
+      { max: 90, label: 'Restricted hip flexion (70–90°)',
+        adult: 'Cannot achieve standard sitting position. Reclined seating or hip flexion stop set to available range. Note for KAFO joint prescription.',
+        paeds: 'Cannot sit at 90°. Reclined seating. KAFO to available range.' },
+    ]
+  },
+  rom_hip_ext: {
+    name: 'Hip extension / hip flexion contracture',
+    normal_adult: '0–20°',
+    normal_paeds: 'Infants: significant flexion contracture normal at birth — resolves by 6–12 months',
+    unit: '°',
+    levels_above: [
+      { min: 20, label: 'Significant hip flexion contracture (>20°)',
+        adult: 'Fixed hip flexion contracture. Standing will show anterior pelvic tilt and compensatory lumbar hyperlordosis. KAFO must accommodate — do not set hip to full extension. Heel raise on the affected side may reduce functional LLD caused by the contracture. Refer for surgical review if severe.',
+        paeds: 'Significant contracture in child. Assess for DDH, CP or neurological cause. Serial stretching/casting. KAFO to accommodate. Urgent physiotherapy.' },
+      { min: 10, label: 'Moderate hip flexion contracture (10–20°)',
+        adult: 'Moderate contracture. Will cause anterior pelvic tilt. Accommodate in brace. Monitor for progression.',
+        paeds: 'Moderate contracture. Serial stretching. Monitor. KAFO if bracing indicated.' },
+    ]
+  },
+  rom_hip_abd: {
+    name: 'Hip abduction',
+    normal_adult: '40–45°',
+    normal_paeds: 'Infants: 60–80°. Reduces toward adult range with development.',
+    unit: '°',
+    levels: [
+      { max: 20, label: 'Severely restricted hip abduction (<20°)',
+        adult: 'Very restricted. Possible hip pathology — OA, labral tear, post-surgical stiffness. Hip abduction orthosis unlikely to help if range is this restricted. Medical review recommended.',
+        paeds: 'Severely restricted in child. URGENT DDH or Perthes assessment. Do not force abduction. Immediate orthopaedic review.' },
+      { max: 30, label: 'Moderately restricted hip abduction (20–30°)',
+        adult: 'Moderate restriction. Hip abduction orthosis should be set within available range — never beyond it. Check for OA or hip pathology.',
+        paeds: 'Moderate restriction. Assess for DDH. Hip abduction orthosis set within available range. Orthopaedic review.' },
+    ]
+  },
+  rom_shoulder_abd: {
+    name: 'Shoulder abduction',
+    normal_adult: '180°',
+    normal_paeds: '170–180°',
+    unit: '°',
+    levels: [
+      { max: 60, label: 'Severely restricted shoulder abduction (<60°)',
+        adult: 'Severe restriction. Overhead reach impossible. Shoulder orthosis design must not require overhead positioning. Axillary hygiene may be compromised — padded abduction brace at available range.',
+        paeds: 'Severe restriction. Assess cause. Burns contracture — anti-contracture position splinting. Brachial plexus — positioning brace.' },
+      { max: 90, label: 'Restricted shoulder abduction (60–90°)',
+        adult: 'Cannot reach overhead. Shoulder sling or abduction brace set within available range. Axillary padding.',
+        paeds: 'Restricted. Brace within range. Monitor.' },
+      { max: 130, label: 'Mildly restricted shoulder abduction (90–130°)',
+        adult: 'Some overhead restriction. Monitor. Shoulder support for symptomatic activities.',
+        paeds: 'Mild restriction. Monitor.' },
+    ]
+  },
+  rom_elbow_flex: {
+    name: 'Elbow flexion',
+    normal_adult: '145–150°',
+    normal_paeds: '145–150°',
+    unit: '°',
+    levels: [
+      { max: 90, label: 'Severely restricted elbow flexion (<90°)',
+        adult: 'Cannot bring hand to mouth. MAS or elbow-powered orthosis. Dynamic elbow orthosis for rehabilitation. OT referral for ADL adaptation.',
+        paeds: 'Severe restriction. MAS or dynamic elbow orthosis. OT referral.' },
+      { max: 110, label: 'Restricted elbow flexion (90–110°)',
+        adult: 'Reaching face-level tasks difficult. Dynamic elbow orthosis or MAS for meals.',
+        paeds: 'Restricted. Dynamic elbow orthosis. OT.' },
+    ]
+  },
+  rom_elbow_ext: {
+    name: 'Elbow extension / flexion contracture',
+    normal_adult: '0° (full extension)',
+    normal_paeds: '0°',
+    unit: '°',
+    levels_above: [
+      { min: 30, label: 'Significant elbow flexion contracture (>30°)',
+        adult: 'Fixed flexion contracture. Cannot straighten arm. Serial casting or dynamic extension splint. Accommodate in brace — do not set joint to 0° if patient cannot achieve it.',
+        paeds: 'Significant contracture. Serial casting. Dynamic extension orthosis.' },
+      { min: 15, label: 'Moderate elbow flexion contracture (15–30°)',
+        adult: 'Moderate contracture. Dynamic extension splint for rehabilitation. Night extension splinting.',
+        paeds: 'Moderate contracture. Night extension splinting. Serial casting.' },
+    ]
+  },
+  rom_wrist_ext: {
+    name: 'Wrist extension',
+    normal_adult: '70°',
+    normal_paeds: '70–80°',
+    unit: '°',
+    levels: [
+      { max: 10, label: 'Severely restricted wrist extension (<10°)',
+        adult: 'Cannot position wrist for functional grip. Cock-up wrist splint at maximum comfortable extension. If <0° — set splint at neutral, progress gradually. Serial casting if appropriate.',
+        paeds: 'Severe restriction. Wrist extension splint at maximum comfortable range. Serial casting if burns/contracture.' },
+      { max: 30, label: 'Restricted wrist extension (10–30°)',
+        adult: 'Restricted but may have some functional grip if wrist is supported in available extension. Wrist support orthosis at maximum comfortable range.',
+        paeds: 'Restricted. Wrist support orthosis. Night splinting.' },
+      { max: 50, label: 'Mildly restricted wrist extension (30–50°)',
+        adult: 'Mild restriction. Functional grip usually maintained. Wrist support for sustained tasks.',
+        paeds: 'Mild restriction. Monitor.' },
+    ]
+  },
+  rom_wrist_flex: {
+    name: 'Wrist flexion',
+    normal_adult: '80°',
+    normal_paeds: '80–90°',
+    unit: '°',
+    levels: [
+      { max: 20, label: 'Severely restricted wrist flexion (<20°)',
+        adult: 'Very restricted flexion. Power grip compromised. OT for adapted equipment. Wrist support in comfortable position.',
+        paeds: 'Severe restriction. OT referral. Wrist support.' },
+    ]
+  },
+  rom_cervical: {
+    name: 'Cervical ROM',
+    normal_adult: 'Flexion/extension ~45°, rotation ~60–80°, side-flexion ~45°',
+    normal_paeds: 'Similar to adult by school age',
+    unit: '°',
+    levels: [
+      { max: 20, label: 'Severely restricted cervical ROM (<20°)',
+        adult: 'CAUTION: Severely restricted cervical motion. Ensure trauma or instability has been excluded before any orthotic application. Rigid cervical collar (Philadelphia, Miami-J) if instability present. Soft collar for pain management only if stability confirmed.',
+        paeds: 'Severe restriction. URGENT: exclude atlantoaxial instability (common in Down syndrome, RA, JIA). No orthotic without medical clearance.' },
+      { max: 30, label: 'Restricted cervical ROM (20–30°)',
+        adult: 'Significant restriction. Cervical collar for pain management. Check red flags — trauma, myelopathy, instability.',
+        paeds: 'Restricted. Check for atlantoaxial instability. Medical review before collar.' },
+    ]
+  },
+  rom_spine_flex: {
+    name: 'Lumbar/spinal flexion',
+    normal_adult: 'Highly variable — pain response and neurological symptoms more clinically relevant than absolute value',
+    normal_paeds: 'Highly variable — compare with function and opposite motion',
+    unit: '°',
+    levels: [
+      { max: 10, label: 'Severely restricted spinal flexion (<10°)',
+        adult: 'Very restricted. Assess red flags: fracture, infection, tumour, myelopathy. Spinal orthosis for protection if instability or fracture confirmed. Do not brace without diagnosis.',
+        paeds: 'Severe restriction. Exclude serious pathology before bracing. Medical review.' },
+    ]
+  },
+  rom_patella_glide: {
+    name: 'Patellar mobility / glide',
+    normal_adult: '1–2 quadrants each direction with quadriceps relaxed',
+    normal_paeds: 'Similar to adult. Check for patella alta/baja and bipartite patella',
+    unit: '',
+    select: true,
+    levels_select: {
+      'Lateral hypomobility — tight retinaculum, restricted glide': {
+        adult: 'Lateral hypomobility: tight lateral retinaculum restricts medial glide. Patellar mobilisation in physiotherapy. Consider patellar taping (McConnell). Knee orthosis with lateral patellar buttress may assist.',
+        paeds: 'Lateral hypomobility in child. Physiotherapy — patellar mobilisation and taping. Monitor for patellar subluxation risk.' },
+      'Medial hypomobility — post-surgical, restricts flexion': {
+        adult: 'Post-surgical medial hypomobility. Restricts knee flexion — mobilise actively. Physiotherapy essential. Document as cause of restricted knee flexion if measured.',
+        paeds: 'Post-surgical. Physiotherapy mobilisation. Monitor flexion recovery.' },
+      'Lateral hypermobility — apprehension positive (instability)': {
+        adult: 'Patellar instability confirmed (apprehension positive). Knee orthosis with medial patellar buttress and lateral felt pad to prevent lateral subluxation during activity. MPFL reconstruction consideration if recurrent.',
+        paeds: 'Patellar instability in child. Knee orthosis with medial buttress. URGENT orthopaedic review if recurrent dislocation. Check for patella alta.' },
+      'Pain on glide — no mechanical restriction': {
+        adult: 'Patellofemoral pain with no instability. Patellar taping, VMO strengthening, knee sleeve with patellar cutout for pain relief.',
+        paeds: 'PFJ pain without instability. Patellar taping. VMO strengthening. Monitor.' },
+    }
+  }
+};
+
+/* ── CONFLICT DETECTION RULES ──────────────────────────────────────
+   Each conflict: {id, test(romVals, strVals, findings, isKids), message, options}
+   ──────────────────────────────────────────────────────────────────*/
+var CONFLICTS = [
+
+  /* 1. Equinus + Normal/Strong tibialis anterior → spastic equinus, not flaccid */
+  { id: 'equinus_with_normal_ta',
+    test: function(r,s,f,k){ return r.rom_ankle_df!==null && r.rom_ankle_df<=5 && s.str_tibialis_anterior && ['4/5','5/5'].includes(s.str_tibialis_anterior); },
+    title: 'Equinus + Normal tibialis anterior strength',
+    message: 'Ankle dorsiflexion is restricted ('+'{ankle_df}'+'°) BUT tibialis anterior is strong ('+'{ta_str}'+'). This combination strongly suggests SPASTIC EQUINUS (tone-driven), not flaccid weakness. The treatment path is completely different. Please confirm the cause:',
+    options: [
+      { value: 'spastic', label: 'Spastic equinus — increased tone is preventing dorsiflexion',
+        instruction: 'SPASTIC EQUINUS CONFIRMED: Tone-aware AFO. Do NOT use dorsiflexion assist spring (it fights spasticity). Hinged AFO with plantarflexion stop at maximum tolerated comfortable range. Consider botulinum toxin referral. Serial casting to gain range before definitive AFO. NEVER force correction.' },
+      { value: 'structural', label: 'Fixed structural equinus — joint is mechanically blocked (no tone component)',
+        instruction: 'STRUCTURAL EQUINUS CONFIRMED: Accommodate the fixed position. Heel raise in footwear. Solid AFO at the fixed angle. Do not attempt to dorsiflex beyond available range — this risks injury.' },
+      { value: 'pain', label: 'Pain-limited — patient is guarding, not truly restricted',
+        instruction: 'PAIN-GUARDING: True ROM may be greater than measured. Reassess ROM after adequate analgesia. Treat underlying pain cause before prescribing based on this ROM measurement.' },
+    ]
+  },
+
+  /* 2. Equinus + Weak tibialis anterior → could be flaccid OR spastic with weak antagonist */
+  { id: 'equinus_with_weak_ta',
+    test: function(r,s,f,k){ return r.rom_ankle_df!==null && r.rom_ankle_df<=5 && s.str_tibialis_anterior && ['0/5','1/5','2/5'].includes(s.str_tibialis_anterior); },
+    title: 'Equinus + Weak tibialis anterior — flaccid or spastic?',
+    message: 'Ankle dorsiflexion is restricted ('+'{ankle_df}'+'°) AND tibialis anterior is weak ('+'{ta_str}'+'/5). This could be flaccid equinus (nerve injury, spina bifida) OR spastic equinus where the antagonist is also weak. Treatment differs significantly:',
+    options: [
+      { value: 'flaccid', label: 'Flaccid equinus — nerve or lower motor neuron cause (polio, spina bifida, peripheral nerve palsy)',
+        instruction: 'FLACCID EQUINUS: AFO with dorsiflexion assist (spring or elastic). Solid AFO if full equinus. D-ring and toe-raising spring if calliper used. No tone — device can and should assist dorsiflexion actively.' },
+      { value: 'spastic_weak', label: 'Spastic equinus with associated weakness — upper motor neuron cause (stroke, CP, TBI)',
+        instruction: 'SPASTIC EQUINUS WITH WEAKNESS: Tone-aware AFO with hinged design and plantarflexion stop. Do NOT use dorsiflexion assist spring — may increase spasm. Serial casting. Botulinum toxin referral.' },
+      { value: 'structural_weak', label: 'Long-standing structural equinus — joint contracted AND muscle wasted',
+        instruction: 'LONG-STANDING STRUCTURAL EQUINUS: Accommodate the fixed position. Heel raise. Solid AFO at fixed angle. Gradual serial casting only if some joint flexibility remains confirmed on examination.' },
+    ]
+  },
+
+  /* 3. Knee hyperextension + Strong quadriceps → ligamentous laxity, not weakness */
+  { id: 'recurvatum_strong_quads',
+    test: function(r,s,f,k){ return r.rom_knee_ext!==null && r.rom_knee_ext<-5 && s.str_quadriceps && ['4/5','5/5'].includes(s.str_quadriceps); },
+    title: 'Knee hyperextension + Normal quadriceps strength',
+    message: 'Knee hyperextends ('+'{knee_ext}'+'°) but quadriceps are strong ('+'{quad_str}'+'). Strong quads with recurvatum means the quadriceps are DRIVING the hyperextension, not that they are absent. Please confirm the cause:',
+    options: [
+      { value: 'laxity', label: 'Ligamentous laxity — posterior capsule and/or PCL insufficiency',
+        instruction: 'LIGAMENTOUS RECURVATUM: AFO set in 3–5° dorsiflexion (ground reaction pushes knee into flexion). Or knee orthosis with posterior hyperextension stop. Do NOT use solid ankle AFO in plantarflexion — this worsens recurvatum.' },
+      { value: 'neuro_recurvatum', label: 'Neurological recurvatum — spastic quads / extensor pattern (CP, stroke)',
+        instruction: 'NEUROLOGICAL RECURVATUM: Tone-aware management. AFO in dorsiflexion to break extensor pattern. Physiotherapy for tone management. KAFO with hyperextension stop if AFO alone insufficient.' },
+      { value: 'habitual', label: 'Habitual — patient leans into hyperextension as a compensation (hip or trunk weakness)',
+        instruction: 'COMPENSATORY RECURVATUM: Treat the underlying cause — likely hip extensor or trunk weakness driving the compensation. AFO in slight dorsiflexion to discourage recurvatum. Gait re-training.' },
+    ]
+  },
+
+  /* 4. Hallux rigidus (severe MTP restriction) + No rocker prescribed */
+  { id: 'hallux_rigidus_no_rocker',
+    test: function(r,s,f,k){ return r.rom_first_mtp_df!==null && r.rom_first_mtp_df<40 && f.indexOf('Hallux rigidus/limitus')>-1; },
+    title: 'Severe 1st MTP restriction — rocker sole not prescribed?',
+    message: '1st MTP dorsiflexion is severely restricted ('+'{mtp_df}'+'°). This joint cannot flex enough for normal toe-off. Without a rocker sole, the patient is forced to roll over a stiff joint causing pain and progressive damage. Have you prescribed a toe-only rocker sole?',
+    options: [
+      { value: 'add_rocker', label: 'Yes — I will add a toe-only rocker sole to the prescription',
+        instruction: 'TOE-ONLY ROCKER SOLE ADDED: Apex must be positioned immediately proximal to (just behind) the 1st MTPJ. Add rigid shank. Add compensating heel piece. This is the definitive conservative management for hallux rigidus — do not omit any of the three components.' },
+      { value: 'surgical', label: 'Patient is awaiting surgical correction — temporary management only',
+        instruction: 'PRE-SURGICAL: Rigid-soled shoe with temporary toe-only rocker as interim management. Document clearly as temporary. Review post-surgery.' },
+      { value: 'accommodate', label: 'Patient cannot tolerate rocker — stiff sole and extra depth toe box only',
+        instruction: 'ACCOMMODATION ONLY: Stiff sole plate to limit joint loading. Extra depth toe box to remove dorsal pressure. Note: this is less effective than rocker sole but may be required by patient preference or tolerance.' },
+    ]
+  },
+
+  /* 5. Pes planus finding + Normal tibialis posterior + No medial support prescribed */
+  { id: 'pes_planus_consider_cause',
+    test: function(r,s,f,k){ return f.indexOf('Pes planus')>-1 && s.str_tibialis_posterior && ['4/5','5/5'].includes(s.str_tibialis_posterior); },
+    title: 'Pes planus with normal tibialis posterior — what is the cause?',
+    message: 'Flat foot is recorded but tibialis posterior is strong. This suggests the flat foot is NOT caused by tibialis posterior weakness. Please confirm the mechanism:',
+    options: [
+      { value: 'ligamentous', label: 'Ligamentous laxity / hypermobility — foot collapses due to joint laxity not muscle weakness',
+        instruction: 'LIGAMENTOUS FLAT FOOT: Medial arch insole to support the arch passively. Firm heel counter. Extended medial heel counter if valgus is significant. UCBL if collapse is severe. Strengthening will not correct this — support is required.' },
+      { value: 'developmental', label: 'Developmental / paediatric — normal flat foot in young child (<7 years)',
+        instruction: 'DEVELOPMENTAL FLAT FOOT: Flat feet are NORMAL in children under 7 years. Arch insoles in children under 7 with no symptoms and no fixed deformity are NOT indicated. Monitor. Only intervene if symptomatic, fixed, or asymmetric. Educate the parents.' },
+      { value: 'post_injury', label: 'Post-traumatic or post-surgical flat foot',
+        instruction: 'POST-TRAUMATIC FLAT FOOT: Medial arch support. Firm counter. UCBL if severe. Note surgical or injury history clearly on job card.' },
+    ]
+  },
+
+  /* 6. Hip flexion contracture + Child under paediatric age flag → distinguish cause */
+  { id: 'hip_contracture_paeds',
+    test: function(r,s,f,k){ return k && r.rom_hip_ext!==null && r.rom_hip_ext>15; },
+    title: 'Hip flexion contracture in a paediatric patient',
+    message: 'Hip flexion contracture of '+'{hip_ext}'+'° in a paediatric patient. In children, this may be developmental, neurological, or pathological. Please confirm:',
+    options: [
+      { value: 'cp', label: 'Cerebral palsy / neurological — spastic hip flexors causing the contracture',
+        instruction: 'SPASTIC HIP FLEXION CONTRACTURE (CP): Do not force extension. Serial casting if moderate and improving. AFO/KAFO to accommodate available range. Botulinum toxin referral to hip flexors. Physiotherapy for positioning and stretching. Hip abduction orthosis at night for positioning.' },
+      { value: 'ddh', label: 'DDH or hip pathology — hip is displaced or subluxed causing the apparent contracture',
+        instruction: 'DDH-RELATED HIP FLEXION: URGENT orthopaedic review before orthotic management. Hip abduction in the correct position of stability must be confirmed. Never apply traction or forced abduction without imaging confirmation of reduction.' },
+      { value: 'developmental', label: 'Normal neonatal flexion — infant under 6 months, this is expected',
+        instruction: 'NEONATAL FLEXION: Normal in infants under 6 months. Measure the Thomas test at each review. Should reduce toward 0° by 6–12 months. No orthotic indicated for normal neonatal flexion.' },
+    ]
+  },
+
+  /* 7. Wrist drop finding + Strong wrist extensors → inconsistency */
+  { id: 'wrist_drop_strong_extensors',
+    test: function(r,s,f,k){ return f.indexOf('Wrist drop')>-1 && s.str_wrist_extensors && ['4/5','5/5'].includes(s.str_wrist_extensors); },
+    title: 'Wrist drop recorded but wrist extensors graded strong',
+    message: 'Wrist drop is ticked as a finding but wrist extensors are graded '+'{wrist_ext_str}'+'/5. These are contradictory. A true wrist drop requires wrist extensor weakness. Please review:',
+    options: [
+      { value: 'retest', label: 'Retest — I may have graded incorrectly. Wrist extensors are likely weak',
+        instruction: 'RETEST WRIST EXTENSORS: Ensure you are testing extensor carpi radialis, not compensating with finger extensors. Grade in gravity-eliminated position first. A true wrist drop will show 0–2/5. Update the strength grade before generating the final job card.' },
+      { value: 'pain_inhibited', label: 'Pain-inhibited — wrist drops due to pain not weakness. Strength is present but not used',
+        instruction: 'PAIN-INHIBITED WRIST: Wrist support splint in extension for comfort and to rest the painful joint. Reassess strength after pain management. True wrist drop unlikely if extensors were 4–5/5 when tested.' },
+      { value: 'intermittent', label: 'Intermittent drop — weakness is fatigue-related or intermittent (e.g. radial nerve compression)',
+        instruction: 'INTERMITTENT WRIST DROP: Dynamic or functional wrist splint for activities where drop occurs. Investigate for radial nerve compression (Saturday night palsy, crutch palsy). If recent onset — may recover. Static wrist support at night and during fatigue-prone tasks.' },
+    ]
+  },
+
+  /* 8. Spasticity finding + Dorsiflexion assist prescribed */
+  { id: 'spasticity_with_df_assist',
+    test: function(r,s,f,k){ return (f.indexOf('Spasticity')>-1 || f.indexOf('spastic')>-1) && r.rom_ankle_df!==null && r.rom_ankle_df<=10; },
+    title: 'Spasticity present with restricted ankle dorsiflexion',
+    message: 'Spasticity is recorded AND ankle dorsiflexion is restricted. This combination requires careful AFO design. A dorsiflexion assist spring will actively fight spastic plantarflexors and can increase spasm. Please confirm your AFO design:',
+    options: [
+      { value: 'hinged_stop', label: 'Hinged AFO with plantarflexion stop at maximum comfortable range — NO dorsiflexion assist',
+        instruction: 'CORRECT FOR SPASTIC EQUINUS: Hinged AFO with plantarflexion stop. No spring assist. Set stop at maximum comfortable passive range — not necessarily 90°. Serial casting may be needed first to gain range before AFO.' },
+      { value: 'solid_afo', label: 'Solid AFO accommodating the fixed ankle position',
+        instruction: 'SOLID AFO: Set at maximum comfortable range — do not force to 90° if joint is rigid. Total contact fit essential. Review after botulinum toxin or casting if tone management is planned.' },
+      { value: 'dynamic', label: 'Dynamic/tone-inhibiting AFO (DAFO/GRAFO) — tone is manageable',
+        instruction: 'TONE-INHIBITING DAFO/GRAFO: Total contact design to reduce tone through sensory input. Trim lines to provide maximum contact. For mild to moderate spasticity only.' },
+    ]
+  },
+
+  /* 9. Knee hyperextension finding + AFO not set in dorsiflexion */
+  { id: 'recurvatum_afo_angle',
+    test: function(r,s,f,k){ return (f.indexOf('Knee hyperextension')>-1) && r.rom_ankle_df!==null && r.rom_ankle_df>10; },
+    title: 'Knee hyperextension with excessive ankle dorsiflexion',
+    message: 'Knee hyperextension is present AND ankle dorsiflexion is '+'{ankle_df}'+'°. Excessive ankle dorsiflexion may be CONTRIBUTING to the recurvatum by allowing the tibia to move too far forward in stance, then collapsing into hyperextension. Please confirm:',
+    options: [
+      { value: 'afo_dorsiflex', label: 'Set AFO in slight dorsiflexion (3–5°) to use ground reaction to flex knee — correct approach',
+        instruction: 'AFO IN DORSIFLEXION: Set solid or hinged AFO at 3–5° dorsiflexion. This positions the tibia forward, and as the patient loads, the ground reaction force travels behind the knee, pushing it into flexion and preventing recurvatum. Do not set in plantarflexion — this worsens recurvatum.' },
+      { value: 'kafo', label: 'Knee control insufficient with AFO alone — KAFO with posterior stop needed',
+        instruction: 'KAFO WITH POSTERIOR HYPEREXTENSION STOP: KAFO with a posterior stop at 0° extension. This mechanically blocks hyperextension. AFO component set in neutral or slight dorsiflexion.' },
+    ]
+  },
+
+  /* 10. Crouch gait finding + AFO prescribed — warn about AFO angle in crouch */
+  { id: 'crouch_afo_angle',
+    test: function(r,s,f,k){ return f.indexOf('Crouch gait')>-1 && r.rom_knee_flex!==null; },
+    title: 'Crouch gait recorded — AFO design is critical',
+    message: 'Crouch gait is present (knee flexed in stance). The AFO must be set correctly or it will WORSEN the crouch. An AFO set too far in dorsiflexion in a crouch patient pushes the tibia forward and increases knee flexion. Please confirm your AFO design:',
+    options: [
+      { value: 'floor_reaction', label: 'Floor-reaction (anterior shell) AFO — correct device for crouch gait',
+        instruction: 'FLOOR-REACTION AFO: The anterior shell blocks forward tibial progression, uses ground reaction to extend the knee, and corrects crouch posture. Set ankle at neutral (90°) or slight plantarflexion. This is the correct AFO type for crouch gait — not a posterior leaf spring.' },
+      { value: 'solid_neutral', label: 'Solid AFO at neutral — acceptable if floor-reaction not available',
+        instruction: 'SOLID AFO AT NEUTRAL: Acceptable as second choice. Ensure ankle is NOT set in dorsiflexion. Neutral or slight plantarflexion stops tibial forward progression. Monitor and upgrade to floor-reaction AFO if crouch persists.' },
+      { value: 'kafo', label: 'KAFO with extension stop — crouch too severe for AFO alone',
+        instruction: 'KAFO WITH EXTENSION STOP: For severe crouch where AFO alone is insufficient. Knee joint set at or near full extension to force upright stance. Physiotherapy for stretching and strengthening alongside orthosis.' },
+    ]
+  },
+];
+
+/* ── MAIN ROM INTERPRETER ────────────────────────────────────────────*/
+function getROMFindings(){
+  var isKids = (document.getElementById('age_group')||{}).value &&
+               document.getElementById('age_group').value.toLowerCase().indexOf('paediatric')>-1;
+  var findings_checked = Array.from(document.querySelectorAll('.finding:checked')).map(function(x){return x.value;});
+  var str_vals = {};
+  document.querySelectorAll('select[id^="str_"]').forEach(function(s){ str_vals[s.id]=s.value; });
+
+  var results   = [];  /* {field, value, label, severity, adult_instr, paeds_instr} */
+  var conflicts = [];  /* detected conflicts needing resolution */
+
+  /* Read all ROM numeric fields */
+  var rom_vals = {};
+  Object.keys(ROM_THRESHOLDS).forEach(function(fid){
+    var def = ROM_THRESHOLDS[fid];
+    if(def.select){
+      rom_vals[fid] = vs(fid);
+    } else {
+      rom_vals[fid] = vn(fid);
+    }
+  });
+
+  /* Interpret numeric ROM fields */
+  Object.keys(ROM_THRESHOLDS).forEach(function(fid){
+    var def = ROM_THRESHOLDS[fid];
+    var val = rom_vals[fid];
+    if(val===null || val==='') return;
+
+    /* SELECT-type fields */
+    if(def.select){
+      if(val && val!=='Normal bilaterally' && val!=='Not tested' && def.levels_select && def.levels_select[val]){
+        var entry = def.levels_select[val];
+        results.push({
+          field: fid, value: val, label: def.name+': '+val,
+          severity: 'warning',
+          display: def.name+': '+val,
+          normal_ref: def.normal_adult,
+          adult_instr: entry.adult,
+          paeds_instr: entry.paeds
+        });
+      }
+      return;
+    }
+
+    /* ABOVE thresholds (contracture, hyperextension — larger value = abnormal) */
+    if(def.levels_above){
+      for(var i=0;i<def.levels_above.length;i++){
+        var lv=def.levels_above[i];
+        if(val>=lv.min){
+          results.push({
+            field:fid, value:val, label:lv.label,
+            severity: val>=lv.min+10?'critical':'warning',
+            display: def.name+': '+val+'° — '+lv.label,
+            normal_ref: isKids?def.normal_paeds:def.normal_adult,
+            adult_instr: lv.adult, paeds_instr: lv.paeds
+          });
+          break;
+        }
+      }
+    }
+
+    /* BELOW negative (hyperextension stored as negative) */
+    if(def.levels_below_negative){
+      for(var j=0;j<def.levels_below_negative.length;j++){
+        var lv2=def.levels_below_negative[j];
+        if(val<=lv2.max){
+          results.push({
+            field:fid, value:val, label:lv2.label,
+            severity:'warning',
+            display: def.name+': '+val+'° — '+lv2.label,
+            normal_ref: isKids?def.normal_paeds:def.normal_adult,
+            adult_instr: lv2.adult, paeds_instr: lv2.paeds
+          });
+          break;
+        }
+      }
+    }
+
+    /* BELOW thresholds (restricted — smaller value = abnormal) */
+    if(def.levels){
+      for(var k2=0;k2<def.levels.length;k2++){
+        var lv3=def.levels[k2];
+        if(val<=lv3.max){
+          results.push({
+            field:fid, value:val, label:lv3.label,
+            severity: val<=(lv3.max/2)?'critical':'warning',
+            display: def.name+': '+val+'° (normal: '+(isKids?def.normal_paeds:def.normal_adult)+') — '+lv3.label,
+            normal_ref: isKids?def.normal_paeds:def.normal_adult,
+            adult_instr: lv3.adult, paeds_instr: lv3.paeds
+          });
+          break;
+        }
+      }
+    }
+  });
+
+  /* Detect conflicts */
+  CONFLICTS.forEach(function(conf){
+    if(conf.test(rom_vals, str_vals, findings_checked, isKids)){
+      /* Substitute actual values into message */
+      var msg = conf.message
+        .replace('{ankle_df}',   rom_vals.rom_ankle_df!==null?rom_vals.rom_ankle_df:'?')
+        .replace('{ta_str}',     str_vals.str_tibialis_anterior||'?')
+        .replace('{knee_ext}',   rom_vals.rom_knee_ext!==null?rom_vals.rom_knee_ext:'?')
+        .replace('{quad_str}',   str_vals.str_quadriceps||'?')
+        .replace('{mtp_df}',     rom_vals.rom_first_mtp_df!==null?rom_vals.rom_first_mtp_df:'?')
+        .replace('{hip_ext}',    rom_vals.rom_hip_ext!==null?rom_vals.rom_hip_ext:'?')
+        .replace('{wrist_ext_str}', str_vals.str_wrist_extensors||'?')
+        .replace('{ankle_df}',   rom_vals.rom_ankle_df!==null?rom_vals.rom_ankle_df:'?');
+      conflicts.push({id:conf.id, title:conf.title, message:msg, options:conf.options});
+    }
+  });
+
+  return {findings: results, conflicts: conflicts, isKids: isKids};
+}
+
+/* ── LIVE CONFLICT UI (shown in ROM tab as user fills in) ───────────*/
+function updateLiveConflicts(){
+  var panel = document.getElementById('conflict-panel');
+  if(!panel) return;
+  var data = getROMFindings();
+  if(!data.conflicts.length && !data.findings.length){
+    panel.innerHTML='';
+    panel.style.display='none';
+    return;
+  }
+  panel.style.display='block';
+  var html='';
+
+  /* ROM findings summary */
+  if(data.findings.length){
+    html+='<div style="background:#F0F8FA;border:1.5px solid var(--teal);border-radius:7px;padding:14px 16px;margin-bottom:14px;">';
+    html+='<div style="font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--teal);font-weight:700;margin-bottom:10px;">📋 ROM Findings Detected</div>';
+    data.findings.forEach(function(f){
+      var col = f.severity==='critical'?'var(--red)':'var(--amber)';
+      html+='<div style="border-left:4px solid '+col+';padding:8px 12px;margin-bottom:8px;background:white;border-radius:0 5px 5px 0;">';
+      html+='<div style="font-weight:700;font-size:.84rem;color:'+col+';">'+f.display+'</div>';
+      html+='<div style="font-size:.8rem;color:#444;margin-top:4px;">'+(data.isKids?f.paeds_instr:f.adult_instr)+'</div>';
+      html+='</div>';
+    });
+    html+='</div>';
+  }
+
+  /* Conflict resolution panels */
+  data.conflicts.forEach(function(conf){
+    var saved = localStorage.getItem('conflict_'+conf.id);
+    html+='<div style="background:#FFF8E6;border:2px solid var(--amber);border-radius:7px;padding:14px 16px;margin-bottom:14px;" id="conflict-box-'+conf.id+'">';
+    html+='<div style="font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;color:var(--amber);font-weight:700;margin-bottom:6px;">⚠ CONFLICT: '+conf.title+'</div>';
+    html+='<div style="font-size:.84rem;color:#5d4a17;margin-bottom:12px;">'+conf.message+'</div>';
+    conf.options.forEach(function(opt){
+      var checked = saved===opt.value?' checked':'';
+      html+='<label style="display:flex;align-items:flex-start;gap:10px;background:white;border:1px solid #e0d08a;border-radius:6px;padding:10px 12px;margin-bottom:8px;cursor:pointer;">';
+      html+='<input type="radio" name="conflict_'+conf.id+'" value="'+opt.value+'"'+checked+' onchange="saveConflict(\''+conf.id+'\',\''+opt.value+'\')" style="margin-top:3px;accent-color:var(--amber);">';
+      html+='<span><strong style="font-size:.84rem;">'+opt.label+'</strong><br>';
+      html+='<span style="font-size:.78rem;color:#444;font-style:italic;">→ '+opt.instruction+'</span></span>';
+      html+='</label>';
+    });
+    if(!saved){
+      html+='<div style="font-size:.78rem;color:var(--red);font-weight:700;margin-top:4px;">⚠ Please select one option above before generating the job card.</div>';
+    } else {
+      html+='<div style="font-size:.78rem;color:var(--green);font-weight:700;margin-top:4px;">✓ Conflict resolved. Resolution will appear in the job card.</div>';
+    }
+    html+='</div>';
+  });
+
+  panel.innerHTML=html;
+}
+
+function saveConflict(confId, val){
+  localStorage.setItem('conflict_'+confId, val);
+  updateLiveConflicts();
+}
+
+function getConflictResolutions(){
+  var out = {};
+  CONFLICTS.forEach(function(c){ var v=localStorage.getItem('conflict_'+c.id); if(v)out[c.id]=v; });
+  return out;
+}
+
+function clearConflicts(){
+  CONFLICTS.forEach(function(c){ localStorage.removeItem('conflict_'+c.id); });
+}
+
+function generateRules(){let f=checkedVals(), devices=[], materials=[], instr=[], warnings=[], rationale=[], fit=[], follow=[], risk=0; const skin=v('skin'), sensation=v('sensation'), pain=Number(v('pain')||0), age=v('age_group'); if(age.includes('Paediatric')){add(instr,'Include growth allowance and schedule earlier review; paediatric fit can change quickly.');add(follow,'Review within 3–6 months, sooner if growth spurt, pain, redness or functional change occurs.');add(rationale,'Paediatric norms were considered; device design must allow growth while maintaining control and skin safety.')} if(pain>=7){risk+=2;add(warnings,'Severe pain recorded — reduce corrective force, check diagnosis, and arrange early review.');add(follow,'Review pain response within 2–4 weeks after fitting.')} else if(pain>=4){risk+=1;add(warnings,'Moderate pain — monitor tolerance and adjust correction gradually.')} if(skin.includes('Open')||skin.includes('Infection')){risk+=4;add(warnings,'Open wound or infection concern — do not apply pressure over affected area; refer/liaise with wound care before definitive fitting.');add(materials,'Very soft washable interface; avoid seams/edges over wound or fragile area.');add(fit,'Check skin before and after trial wear; no redness should persist beyond 20–30 minutes.')} if(skin.includes('Scarred')||skin.includes('fragile')||skin.includes('Red')){risk+=2;add(materials,'Soft low-friction lining with local relief over scar/pressure zones.');add(instr,'Reduce trim-line pressure and pad transitions smoothly.')} if(sensation.includes('Absent')||sensation.includes('Reduced')){risk+=3;add(warnings,'Reduced/absent sensation — high pressure injury risk; patient may not feel rubbing.');add(materials,'Total-contact soft accommodative interface; consider Plastazote/EVA multilayer where appropriate.');add(fit,'Inspect skin at every fitting and teach daily skin checks.')} var muscleGrades=getMuscleGrades();
+    if(muscleGrades.length){
+      risk+=2;
+      muscleGrades.forEach(function(m){
+        add(warnings,'['+m.grade+'] '+m.name+' ('+m.action+'): '+m.meaning);
+        add(instr,'INSTRUCTION for '+m.name+' '+m.grade+': '+m.implication);
+      });
+      add(rationale,'Muscle weakness graded using MRC scale 0–5. Each grade has been mapped to a specific device requirement above. '+(age.includes('Paediatric')?'PAEDIATRIC LOGIC APPLIED — instructions are age-adjusted.':'ADULT LOGIC APPLIED.'));
+    } const text=f.join(' ').toLowerCase(); if(text.includes('neuropathy')||text.includes('ulcer')||text.includes('diabetes')){add(devices,'Diabetic/neuropathic total-contact foot orthosis or accommodative protective device as appropriate.');add(materials,'Multi-density EVA/Plastazote interface, seamless contact surface, pressure redistribution.');add(instr,'Offload previous/current ulcer and callus sites; avoid internal seams and hard edges.');risk+=3} if(text.includes('foot drop')||text.includes('wrist drop')){add(devices, text.includes('wrist drop')?'Wrist-hand orthosis with wrist extension support.':'AFO with dorsiflexion assistance or solid/carbon AFO depending on weakness and instability.');add(instr,'Prioritise swing-phase clearance and safe initial contact.')} if(text.includes('knee hyperextension')||text.includes('buckling')){add(devices,'AFO/KAFO or knee orthosis selected to control sagittal plane instability.');add(instr,'Tune ankle-footwear/knee alignment to reduce recurvatum or buckling during stance.')} if(text.includes('oa')||text.includes('varus')||text.includes('valgus')){add(devices,'Unloader/supportive knee orthosis where deformity is flexible and symptoms match compartment loading.');add(instr,'Confirm skin tolerance and avoid excessive corrective force in fixed deformity.')} if(text.includes('spastic')||text.includes('tone')||text.includes('scissoring')||text.includes('crouch')||text.includes('toe walking')){add(devices,'Tone-aware orthosis with controlled alignment; consider solid/articulated AFO, GRAFO, hip abduction or positioning system as indicated.');add(instr,'Do not force spastic fixed deformity; use gradual positioning and review tolerance.');add(rationale,'Tone and motor-control findings were prioritised because they influence safety, alignment and long-term deformity risk.')} if(text.includes('fracture')||text.includes('post-operative')||text.includes('immobilisation')||text.includes('weight bearing')){add(devices,'Trauma brace/immobilisation orthosis matched to prescription and weight-bearing status.');add(instr,'Respect surgical restrictions; document weight-bearing and ROM limits clearly on brace/job card.')} if(text.includes('scoliosis')||text.includes('kyphosis')||text.includes('spinal')||text.includes('trunk')){add(devices,'Spinal orthosis selected based on curve location, flexibility and functional goal:');
+add(devices,'Cervical: soft collar (pain/minor instability), Philadelphia/Miami-J (moderate control), Halo vest (maximum rigid control post-fracture/surgery).');
+add(devices,'Thoracic: CASH/Jewett hyperextension orthosis (anterior compression fractures T6-L1, keeps spine in extension), custom TLSO (post-surgical, scoliosis, tumour).');
+add(devices,'Lumbar: LSO/chairback/Knight orthosis (mechanical LBP, compression fracture), corset (pain management, support without rigid control).');
+add(devices,'Thoracolumbar/scoliosis: Boston TLSO or custom TLSO for curves 20-40° in growing patients; Milwaukee (CTLSO) for high thoracic curves above T7.');
+add(devices,'Paediatric: Pavlik harness/Rhino/Denis-Browne NOT spinal — use Milwaukee, Boston, SpineCor or custom CTLSO for paediatric scoliosis per curve location and Cobb angle.');add(instr,'Check respiratory tolerance, pressure at bony prominences and sitting/standing alignment.')} if(text.includes('burn')||text.includes('scar')||text.includes('graft')||text.includes('contracture')){add(devices,'Burn splint/pressure garment/positioning orthosis for scar control and contracture prevention.');add(materials,'Low-friction, heat-tolerant, washable materials; avoid shear over grafted skin.');add(instr,'Position scar across joints in anti-contracture posture where tolerated.');risk+=2} if(text.includes('pelvic')||text.includes('pressure ulcer')||text.includes('head control')||text.includes('foot support')){add(devices,'Custom seating system with pelvic positioning, pressure management cushion and postural supports.');add(instr,'Stabilise pelvis first, then align trunk/head and support feet.')} if(devices.length===0)add(devices,'Orthotic prescription to be finalised from clinical findings; use least restrictive device that meets the stated functional goal.'); if(materials.length===0)add(materials,'Standard clinically appropriate materials; upgrade to softer interface if pain, skin risk or sensory loss is present.'); if(instr.length===0)add(instr,'Fabricate to measured dimensions and clinical goal; check alignment dynamically at fitting.'); add(fit,'Check comfort, skin, alignment, function and don/doff ability at fitting.'); add(fit,'Confirm device achieves the stated clinical objective without creating new pressure areas.'); if(!follow.length)add(follow,risk>=4?'High-risk: review within 1–2 weeks after fitting.':'Routine review after fitting, then adjust based on symptoms, growth and wear pattern.'); if(!rationale.length)add(rationale,'Recommendations were generated from diagnosis, pain, skin, sensation, ROM, strength, measurements and selected findings.'); return {devices,materials,instr,warnings,rationale,fit,follow,risk} }
+function row(k,v){return `<div class="jc-row"><div class="jc-key">${k}</div><div class="jc-val">${v||'—'}</div></div>`}
+function list(arr){return arr.map(x=>`<div class="instr-item">→ ${x}</div>`).join('')}
+function generateJobCard(){const r=generateRules(); const findings=checkedVals(); 
+  /* ROM FINDINGS & CONFLICTS */
+  var romData=getROMFindings();
+  var romHtml='';
+  if(romData.findings.length){
+    romHtml+='<div class="jc-section"><div class="jc-section-title">ROM Findings & Clinical Interpretation</div><div class="jc-section-body">';
+    romHtml+='<div style="font-size:.78rem;color:var(--slate);font-style:italic;margin-bottom:10px;">'+
+      (romData.isKids?'PAEDIATRIC logic applied.':'ADULT logic applied.')+
+      ' Values compared against age-appropriate normal reference ranges.</div>';
+    romData.findings.forEach(function(f){
+      var col=f.severity==='critical'?'var(--red)':'var(--amber)';
+      romHtml+='<div style="border-left:4px solid '+col+';padding:9px 13px;margin-bottom:10px;background:#FAFCFE;border-radius:0 5px 5px 0;">';
+      romHtml+='<div style="font-weight:700;font-size:.86rem;color:'+col+';">'+f.display+'</div>';
+      romHtml+='<div style="font-size:.76rem;color:var(--slate);margin:3px 0 6px;">Normal reference: '+f.normal_ref+'</div>';
+      romHtml+='<div style="font-size:.84rem;color:var(--dgrey);">&#8594; '+(romData.isKids?f.paeds_instr:f.adult_instr)+'</div>';
+      romHtml+='</div>';
+    });
+    romHtml+='</div></div>';
+  }
+  var conflictHtml='';
+  var resolutions=getConflictResolutions();
+  if(romData.conflicts.length){
+    conflictHtml+='<div class="jc-section"><div class="jc-section-title" style="background:#C07A00;">&#9888; Conflict Resolutions — Clinician Decisions</div><div class="jc-section-body">';
+    conflictHtml+='<div style="font-size:.78rem;color:var(--slate);font-style:italic;margin-bottom:10px;">These conflicts were detected and resolved by the clinician during assessment. Each resolution is documented here as part of the clinical reasoning record.</div>';
+    romData.conflicts.forEach(function(conf){
+      var res=resolutions[conf.id];
+      var selOpt=conf.options.filter(function(o){return o.value===res;})[0];
+      conflictHtml+='<div style="border:1.5px solid var(--amber);border-radius:6px;padding:11px 14px;margin-bottom:10px;">';
+      conflictHtml+='<div style="font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;color:var(--amber);font-weight:700;margin-bottom:6px;">CONFLICT: '+conf.title+'</div>';
+      if(selOpt){
+        conflictHtml+='<div style="font-size:.84rem;font-weight:700;color:var(--green);margin-bottom:5px;">&#10003; Clinician selected: '+selOpt.label+'</div>';
+        conflictHtml+='<div style="font-size:.84rem;color:var(--dgrey);">&#8594; '+selOpt.instruction+'</div>';
+      } else {
+        conflictHtml+='<div style="font-size:.84rem;color:var(--red);font-weight:700;">&#9888; NOT RESOLVED — Return to ROM tab and select a resolution before signing off.</div>';
+      }
+      conflictHtml+='</div>';
+    });
+    conflictHtml+='</div></div>';
+  }
+
+  let riskLabel=r.risk>=6?'HIGH RISK':r.risk>=3?'MODERATE RISK':'LOWER RISK'; let riskClass=r.risk>=6?'flag-critical':r.risk>=3?'flag-warning':'flag-info'; let html=`<div class="jc-header"><div class="jc-title">Chapter ${CHAPTER} — ${CHAPTER_TITLE} Job Card</div><div class="jc-meta">${v('pt_name')||'Patient'} | ${v('assessment_date')||new Date().toLocaleDateString()} | V4 Clinical Education Logic</div></div><div class="jc-body"><div class="flag ${riskClass}">${riskLabel}</div><div class="jc-section"><div class="jc-section-title">Patient & Assessment</div><div class="jc-section-body">${row('Patient',v('pt_name'))}${row('File number',v('pt_file'))}${row('Age group',v('age_group'))}${row('Diagnosis',v('diagnosis'))}${row('Clinician',v('clinician'))}</div></div><div class="jc-section"><div class="jc-section-title">Key Clinical Findings</div><div class="jc-section-body">${row('Selected findings',findings.join(', ')||'None selected')}${row('Pain',v('pain'))}${row('Skin',v('skin'))}${row('Sensation',v('sensation'))}${row('Function notes',v('function'))}</div></div>${romHtml}${conflictHtml}<div class="jc-section"><div class="jc-section-title">Device Recommendation</div><div class="jc-section-body">${list(r.devices)}</div></div><div class="jc-section"><div class="jc-section-title">Materials / Interface</div><div class="jc-section-body">${list(r.materials)}</div></div><div class="jc-section"><div class="jc-section-title">Fabrication & Alignment Instructions</div><div class="jc-section-body">${list(r.instr)}${v('manual_notes')?'<hr>'+v('manual_notes'):''}</div></div><div class="jc-section"><div class="jc-section-title">Warnings / Contraindications</div><div class="jc-section-body">${r.warnings.length?list(r.warnings):'No major automatic warnings generated. Continue normal clinical judgement.'}</div></div><div class="jc-section"><div class="jc-section-title">Fitting Checklist</div><div class="jc-section-body">${list(r.fit)}</div></div><div class="jc-section"><div class="jc-section-title">Follow-up Plan</div><div class="jc-section-body">${list(r.follow)}</div></div><div class="jc-section"><div class="jc-section-title">Clinical Reasoning</div><div class="jc-section-body">${list(r.rationale)}</div></div><div class="small-note">This decision-support output assists clinical reasoning but does not replace the prescribing Orthotist Prosthetist's judgement. Verify against patient presentation, referral instructions and local protocols.</div></div>`; document.getElementById('jobcard-output').innerHTML=html;document.getElementById('jobcard-output').style.display='block';document.getElementById('jobcard-empty').style.display='none';document.getElementById('jobcard-actions').style.display='flex';switchTab('jobcard')}
+function downloadJobCard(){const content='<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Job Card</title><style>'+"\n:root{--navy:#1B3A6B;--teal:#1F7A8C;--teal2:#2A9DB5;--green:#1A6B3A;--amber:#C07A00;--red:#9B2020;--slate:#4E6E8E;--lgrey:#EBF2F7;--mgrey:#C5D8E8;--dgrey:#2D2D2D;--body:#F4F7FA;--white:#FFF;--border:#CBD8E6;--font-display:Georgia,serif;--font-body:Arial,sans-serif;--font-mono:Consolas,monospace}*{box-sizing:border-box}body{margin:0;font-family:var(--font-body);background:var(--body);color:var(--dgrey);line-height:1.45}.site-header{background:var(--navy);padding:18px 36px;display:flex;align-items:center;gap:20px;border-bottom:4px solid var(--teal);position:sticky;top:0;z-index:10}.header-logo{font-family:var(--font-display);font-size:1.5rem;color:white}.header-logo span{color:var(--teal2);font-style:italic}.header-subtitle{font-family:var(--font-mono);font-size:.68rem;color:#b9d2e6;letter-spacing:.08em;text-transform:uppercase}.header-badge{margin-left:auto;background:var(--teal);color:#fff;font-family:var(--font-mono);font-size:.66rem;padding:5px 12px;border-radius:20px}.tabs{display:flex;background:var(--navy);padding:0 36px;gap:2px;border-bottom:3px solid var(--teal);overflow-x:auto}.tab{padding:12px 18px;cursor:pointer;font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;color:#b9d2e6;border-bottom:3px solid transparent;white-space:nowrap}.tab.active{color:white;border-bottom-color:var(--teal2)}.main-container{max-width:1120px;margin:0 auto;padding:26px 18px 80px}.tab-panel{display:none}.tab-panel.active{display:block}.form-section{background:#fff;border:1px solid var(--border);border-radius:9px;margin-bottom:18px;overflow:hidden}.section-header{background:var(--navy);color:#fff;padding:12px 18px;font-family:var(--font-mono);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;display:flex;gap:10px;align-items:center}.num{background:var(--teal);width:25px;height:25px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center}.section-body{padding:18px}.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.span-2{grid-column:span 2}.field{display:flex;flex-direction:column;gap:5px}.field label{font-size:.72rem;font-family:var(--font-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--slate);font-weight:700;display:flex;align-items:center;gap:6px}.help{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;background:var(--teal);color:#fff;border-radius:50%;font-size:.72rem;cursor:help}.field-hint{font-size:.8rem;color:#517086;font-style:italic;margin:0 0 4px;line-height:1.45}.teach{background:#F7FBFD;border-left:4px solid var(--teal);padding:9px 11px;border-radius:5px;font-size:.82rem;color:#2b5061;margin-top:3px}.norm{background:#fff8e6;border-left:4px solid var(--amber);padding:8px 10px;border-radius:5px;font-size:.8rem;color:#5d4a17}.field input,.field select,.field textarea{border:1.5px solid var(--border);border-radius:5px;padding:9px 11px;font-size:.88rem;background:#FAFCFE}.field textarea{min-height:72px;resize:vertical}.check-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}.check-card{border:1px solid var(--border);border-radius:7px;padding:10px;background:#FAFCFE;font-size:.86rem}.check-card input{margin-right:7px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:6px;padding:11px 18px;font-family:var(--font-mono);font-size:.75rem;text-transform:uppercase;cursor:pointer;font-weight:700}.btn-primary{background:var(--navy);color:#fff}.btn-secondary{background:var(--teal);color:#fff}.btn-outline{background:#fff;color:var(--navy);border:2px solid var(--navy)}#jobcard-output{display:none;background:#fff;border:2px solid var(--navy);border-radius:8px;overflow:hidden}.jc-header{background:var(--navy);color:#fff;padding:22px 26px}.jc-title{font-family:var(--font-display);font-size:1.7rem}.jc-meta{font-family:var(--font-mono);font-size:.7rem;color:#b9d2e6}.jc-body{padding:22px 26px}.jc-section{border:1px solid var(--border);border-radius:6px;margin-bottom:16px;overflow:hidden}.jc-section-title{background:var(--navy);color:#fff;padding:8px 13px;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}.jc-section-body{padding:12px 14px}.jc-row{display:flex;border-bottom:1px solid var(--lgrey);gap:10px;padding:7px 0}.jc-row:last-child{border-bottom:none}.jc-key{min-width:210px;color:var(--navy);font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;font-weight:700}.jc-val{flex:1;font-size:.86rem}.flag{display:inline-block;margin:3px;padding:4px 9px;border-radius:4px;font-family:var(--font-mono);font-size:.7rem;font-weight:700}.flag-critical{background:#FDEAEA;color:var(--red);border:1px solid #f0b5b5}.flag-warning{background:#FFF8E6;color:var(--amber);border:1px solid #efd17b}.flag-info{background:#E8F2FA;color:var(--navy);border:1px solid var(--mgrey)}.instructions-block{background:#F0F8FA;border:1.5px solid var(--teal);border-radius:6px;padding:14px 18px;margin-top:12px}.instr-item{padding:5px 0;border-bottom:1px solid var(--lgrey);font-size:.86rem}.instr-item:last-child{border-bottom:none}.small-note{font-size:.75rem;color:var(--slate);font-family:var(--font-mono)}.ref-table{width:100%;border-collapse:collapse;font-size:.84rem}.ref-table th,.ref-table td{border:1px solid var(--border);padding:8px;text-align:left;vertical-align:top}.ref-table th{background:var(--lgrey);color:var(--navy);font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase}@media(max-width:760px){.site-header{padding:13px 14px}.tabs{padding:0 8px}.main-container{padding:14px 10px}.span-2{grid-column:span 1}.jc-row{display:block}.jc-key{min-width:0;margin-bottom:3px}}@media print{.site-header,.tabs,.actions,.tab-panel:not(#jobcard-tab){display:none!important}body{background:#fff}.main-container{max-width:none;padding:0}#jobcard-output{display:block!important;border:0}.jc-header,.jc-section-title,.flag,.instructions-block{-webkit-print-color-adjust:exact;print-color-adjust:exact}}\n"+'</style></head><body>'+document.getElementById('jobcard-output').innerHTML+'</body></html>'; const blob=new Blob([content],{type:'text/html'}); const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(v('pt_name')||'job_card').replace(/\s+/g,'_')+'_chapter_'+CHAPTER+'_jobcard.html';a.click();}
+</script></body></html>
